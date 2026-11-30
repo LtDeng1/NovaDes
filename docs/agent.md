@@ -38,6 +38,9 @@ ToolRegistry ── CAD tools ── CadHost ── NovaDes widgets
 3. 点击“测试连接”，保存后即可在输入框描述建模需求。
 
 设置保存在 `~/.novades/agent/config.json`（可用 `NOVADES_AGENT_HOME` 覆盖目录）。
+该目录可能包含 API Key、凭据引用与会话内容，请勿复制到仓库中，也不要提交；
+仓库内对应的运行时路径（`.novades/agent/`、`.novades/sessions/` 等）已在
+`.gitignore` 中排除。
 Windows 上保存配置时使用当前用户的 DPAPI 加密 API Key。Linux/macOS 安装可选依赖
 `keyring` 后使用系统凭据存储（Secret Service / Keychain），配置文件只保留
 `api_key_keyring` 引用；未安装或钥匙串不可用时退回配置文件，并在支持 chmod 的系统

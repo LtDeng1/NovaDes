@@ -107,11 +107,22 @@ venv.bak/
 # NovaDes local and generated artifacts
 graphify-out/
 examples/tmp/
-.novades/agent/
-.novades/sessions/
 屏幕截图*.png
 readagent.md
 readagent1.md
+
+# Agent runtime data can contain API keys, credentials and chat logs.
+# Keep it out of the repository (see docs/agent.md).
+.novades/agent/
+.novades/sessions/
+.novades/checkpoints/
+.novades/artifacts/
+.novades/config.json
+.novades/profiles.json
+.env.*
+!.env.example
+*.pem
+*.key
 
 # The PyInstaller recipe at the repo root is source, despite the *.spec rule above
 !pyinstaller.spec

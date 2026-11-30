@@ -36,8 +36,10 @@ model. Writes and script execution are gated by the existing
 "变更前确认 / 直接自动应用" switch.
 
 Configuration and sessions live under `~/.novades/agent/`
-(override with `NOVADES_AGENT_HOME`). See [docs/agent.md](docs/agent.md) for
-architecture, tools, approval semantics and environment variables.
+(override with `NOVADES_AGENT_HOME`). That directory can contain API keys and
+session data; it is outside this repository and must never be copied into it or
+committed. See [docs/agent.md](docs/agent.md) for architecture, tools, approval
+semantics and environment variables.
 
 ## Documentation
 
