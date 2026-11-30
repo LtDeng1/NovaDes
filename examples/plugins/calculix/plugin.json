@@ -1,0 +1,15 @@
+{
+  "id": "calculix",
+  "name": "CalculiX 求解器",
+  "description": "通过 WSL 使用发行版内安装的 Linux 版 CalculiX（ccx）。",
+  "category": "analysis",
+  "version": "1.0.0",
+  "kind": "fea_solver",
+  "api_version": 1,
+  "runtime": "wsl",
+  "executable": "ccx",
+  "env_var": "NOVADES_CCX",
+  "capabilities": ["linear_static", "c3d8", "dat"],
+  "size": "0 MB（仅配置）",
+  "tags": ["FEA", "CalculiX", "分析"]
+}

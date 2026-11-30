@@ -1,0 +1,38 @@
+name: Test Windows Agent
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test-windows-agent:
+    name: Test Windows Agent (headless)
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      PYTHONUTF8: "1"
+      QT_QPA_PLATFORM: "offscreen"
+      NOVADES_AGENT_HOME: '${{ runner.temp }}\novades-agent'
+    steps:
+      - name: "Check out the repo"
+        uses: actions/checkout@v5
+        with:
+          submodules: true
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+
+      - name: Install packages
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+          pip install .[test]
+          pip list
+
+      - name: Windows process, path and credential boundaries
+        run: python -m pytest tests/agent/test_windows_boundaries.py tests/agent/test_process.py tests/agent/test_sandbox.py tests/agent/test_credentials.py tests/agent/test_config.py -q
+
+      - name: Run headless Agent tests
+        run: python -m pytest tests/agent -q

@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "name": "plate",
+      "file": "plate.py",
+      "description": "80x50x6 mounting plate, central D10 bore, four D6 holes",
+      "checks": [
+        {"kind": "size", "axis": "x", "value": 80.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "y", "value": 50.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 6.0, "tolerance": 0.05},
+        {"kind": "hole_diameter", "value": 10.0, "count": 1, "tolerance": 0.05},
+        {"kind": "solid_count", "value": 1, "tolerance": 0},
+        {"kind": "volume", "value": 22850.18, "tolerance": 1.0},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    {
+      "name": "bracket",
+      "file": "bracket.py",
+      "description": "60x40x36 L bracket, two D6 base holes, one D8 wall bore",
+      "checks": [
+        {"kind": "size", "axis": "x", "value": 60.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "y", "value": 40.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 36.0, "tolerance": 0.05},
+        {"kind": "hole_diameter", "value": 8.0, "count": 1, "tolerance": 0.05},
+        {"kind": "solid_count", "value": 1, "tolerance": 0},
+        {"kind": "volume", "value": 24559.12, "tolerance": 1.0},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    {
+      "name": "flange",
+      "file": "flange.py",
+      "description": "80 mm flange, D30 bore, six D8 bolt holes on a 60 mm circle",
+      "checks": [
+        {"kind": "size", "axis": "x", "value": 80.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "y", "value": 80.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 10.0, "tolerance": 0.05},
+        {"kind": "hole_diameter", "value": 30.0, "count": 1, "tolerance": 0.05},
+        {"kind": "solid_count", "value": 1, "tolerance": 0},
+        {"kind": "volume", "value": 40180.97, "tolerance": 2.0},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    {
+      "name": "washer",
+      "file": "washer.py",
+      "description": "30 mm washer with a 12 mm bore, 3 mm thick",
+      "checks": [
+        {"kind": "size", "axis": "x", "value": 30.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 3.0, "tolerance": 0.05},
+        {"kind": "hole_diameter", "value": 12.0, "count": 1, "tolerance": 0.05},
+        {"kind": "solid_count", "value": 1, "tolerance": 0},
+        {"kind": "volume", "value": 1781.28, "tolerance": 0.5},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    {
+      "name": "standoff",
+      "file": "standoff.py",
+      "description": "10 mm round standoff, 20 mm tall, 5 mm through bore",
+      "checks": [
+        {"kind": "size", "axis": "x", "value": 10.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 20.0, "tolerance": 0.05},
+        {"kind": "hole_diameter", "value": 5.0, "count": 1, "tolerance": 0.05},
+        {"kind": "solid_count", "value": 1, "tolerance": 0},
+        {"kind": "volume", "value": 1178.1, "tolerance": 0.5},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    {
+      "name": "sheet_bracket",
+      "file": "sheet_bracket.py",
+      "description": "2 mm bent bracket, 50x30 base, 20 mm upstand, four D4 holes",
+      "checks": [
+        {"kind": "size", "axis": "x", "value": 50.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "y", "value": 30.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 22.0, "tolerance": 0.05},
+        {"kind": "solid_count", "value": 1, "tolerance": 0},
+        {"kind": "volume", "value": 4899.47, "tolerance": 1.0},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    {
+      "name": "assembly",
+      "file": "assembly.py",
+      "description": "Drilled base plate plus seated D12 pin (two objects)",
+      "checks": [
+        {"kind": "object_count", "value": 2, "tolerance": 0},
+        {"kind": "solid_count", "value": 2, "tolerance": 0},
+        {"kind": "size", "axis": "z", "value": 26.0, "tolerance": 0.05},
+        {"kind": "volume", "value": 15983.36, "tolerance": 1.0},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    {
+      "name": "enclosure",
+      "file": "enclosure.py",
+      "description": "60x40x25 open-top enclosure with 2 mm walls and floor",
+      "checks": [
+        {"kind": "size", "axis": "x", "value": 60.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "y", "value": 40.0, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 25.0, "tolerance": 0.05},
+        {"kind": "solid_count", "value": 1, "tolerance": 0},
+        {"kind": "volume", "value": 13632.0, "tolerance": 1.0},
+        {"kind": "valid", "value": true}
+      ]
+    }
+  ]
+}

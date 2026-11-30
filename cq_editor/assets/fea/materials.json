@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "units": {
+    "E_MPa": "MPa",
+    "yield_MPa": "MPa",
+    "nu": "-",
+    "density_t_per_mm3": "t/mm^3"
+  },
+  "materials": [
+    {
+      "id": "steel",
+      "name": "Structural steel",
+      "E_MPa": 210000.0,
+      "nu": 0.30,
+      "yield_MPa": 235.0,
+      "density_t_per_mm3": 7.85e-9,
+      "note": "Generic mild steel; use the actual grade for a final check."
+    },
+    {
+      "id": "stainless",
+      "name": "Stainless steel 304",
+      "E_MPa": 193000.0,
+      "nu": 0.29,
+      "yield_MPa": 205.0,
+      "density_t_per_mm3": 8.00e-9,
+      "note": "Annealed 304; cold-worked grades are stronger."
+    },
+    {
+      "id": "aluminum",
+      "name": "Aluminum 6061-T6",
+      "E_MPa": 68900.0,
+      "nu": 0.33,
+      "yield_MPa": 276.0,
+      "density_t_per_mm3": 2.70e-9,
+      "note": "Typical 6061-T6 plate or extrusion."
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium Ti-6Al-4V",
+      "E_MPa": 114000.0,
+      "nu": 0.34,
+      "yield_MPa": 830.0,
+      "density_t_per_mm3": 4.43e-9,
+      "note": "Annealed Ti-6Al-4V."
+    },
+    {
+      "id": "brass",
+      "name": "Brass C360",
+      "E_MPa": 100000.0,
+      "nu": 0.34,
+      "yield_MPa": 200.0,
+      "density_t_per_mm3": 8.50e-9,
+      "note": "Free-machining brass, indicative values."
+    },
+    {
+      "id": "abs",
+      "name": "ABS",
+      "E_MPa": 2300.0,
+      "nu": 0.35,
+      "yield_MPa": 40.0,
+      "density_t_per_mm3": 1.04e-9,
+      "note": "Injection-moulded ABS; strength depends on grade and process."
+    },
+    {
+      "id": "pla",
+      "name": "PLA",
+      "E_MPa": 3500.0,
+      "nu": 0.35,
+      "yield_MPa": 50.0,
+      "density_t_per_mm3": 1.24e-9,
+      "note": "Printed PLA is anisotropic; this isotropic value is only a rough check."
+    },
+    {
+      "id": "nylon",
+      "name": "Nylon PA6",
+      "E_MPa": 2800.0,
+      "nu": 0.39,
+      "yield_MPa": 70.0,
+      "density_t_per_mm3": 1.14e-9,
+      "note": "Dry, unfilled PA6; moisture and temperature change the properties."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "robot-simulation",
+  "name": "机器人仿真",
+  "description": "在 NovaDes 的 CAD 视口预览 URDF，绑定模型树零件、调节关节并播放姿态。",
+  "category": "analysis",
+  "version": "1.1.0",
+  "kind": "workspace_app",
+  "api_version": 1,
+  "entry": "robot_simulation",
+  "tags": ["URDF", "机器人", "运动学"]
+}

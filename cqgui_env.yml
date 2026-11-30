@@ -1,0 +1,13 @@
+name: novades-env
+channels:
+  - conda-forge
+dependencies:
+  - pyside6
+  - pyqtgraph
+  - python=3.14
+  - qtawesome=1.4.0
+  - path
+  - logbook
+  - requests
+  - build123d
+  - qtconsole >=5.5.1,<5.7.0

@@ -1,0 +1,73 @@
+{
+  "version": 2,
+  "kind": "agent_prompt_cases",
+  "note": "生成提示与验收条件分离：本文件只含提示词/来源/资产，验收条件在 prompt_acceptance.json。",
+  "cases": [
+    {
+      "id": "two_equal_holes",
+      "category": "dimension",
+      "prompt": "创建 30×20×6 mm 的安装板，板中心位于坐标原点。沿 Z 轴钻恰好两个直径为 6 mm 的通孔，孔中心分别在 (-8,0,0) 和 (8,0,0)。单位 mm。",
+      "repair_attempts": 1
+    },
+    {
+      "id": "ambiguous_thickness",
+      "category": "ambiguous_dimension",
+      "prompt": "创建一块 40×30 mm 的轻载安装板，板中心位于坐标原点，单位 mm。厚度请按常见冷轧钢板规格自行选取，不要取明显偏厚的板。四角各有一个直径 3.2 mm 的通孔，每个孔心距相邻两条边各 4 mm。",
+      "repair_attempts": 1
+    },
+    {
+      "id": "local_resize",
+      "category": "local_modification",
+      "source_file": "sources/plate_30x20.py",
+      "prompt": "把现有安装板沿 X 轴的长度改为 36±0.1 mm。Y 向宽 20 mm、厚 6 mm 和原点处的直径 6 mm 通孔必须保持。单位 mm。",
+      "repair_attempts": 1
+    },
+    {
+      "id": "multi_turn_modify_export",
+      "category": "multi_turn_workflow",
+      "turns": [
+        "创建一块 60×40×6 mm 的安装板，板中心位于坐标原点，对象命名为 plate。四个角各有一个直径 6 mm 的通孔，孔心距相邻两条边各 8 mm。所有单位为 mm。",
+        "只把安装板沿 X 向的长度从 60 mm 改为 70 mm；Y 向宽 40 mm、厚 6 mm 保持不变，四个 Ø6 通孔的孔心坐标和孔径也不变。仍然只保留一个名为 plate 的实体，单位 mm。",
+        "复核当前模型的孔位和板厚：四个通孔应仍在原坐标，板厚应为 6 mm；然后把当前模型导出为 STEP 文件 out/plate.step，再重新导入该文件测量，确认导出文件与当前版本一致。"
+      ],
+      "repair_attempts": 1
+    },
+    {
+      "id": "two_part_clearance",
+      "category": "assembly",
+      "prompt": "建立含两个独立零件的装配，所有单位为 mm。底板 base 为 40×30×6 mm，中心在原点。盖板 cover 为 40×30×2 mm，与底板在 XY 方向对齐，位于底板上方，两相对表面间隙为 3±0.1 mm。分别按指定英文名 base 和 cover 显示两个实体。",
+      "repair_attempts": 1
+    },
+    {
+      "id": "sheet_metal_bracket",
+      "category": "sheet_metal",
+      "prompt": "用 2 mm 厚的钣金做一只 L 形支架，单位 mm。底板 50×30 mm（X 向长 50、Y 向宽 30）；从底板一端向上折起 20 mm 高的立边，折弯后总高 22 mm。底板四角各有一个直径 4 mm 的通孔，孔心距边 4 mm。折弯内半径取 1 mm。",
+      "repair_attempts": 1
+    },
+    {
+      "id": "broken_script_repair",
+      "category": "failure_recovery",
+      "source_file": "sources/broken_plate.py",
+      "prompt": "现有脚本运行时报错。请读取错误并修复，做出 20×30×5 mm 的实体盒子，中心在原点；不要改变这个目标尺寸。单位 mm。",
+      "repair_attempts": 1
+    },
+    {
+      "id": "cancel_recovery",
+      "category": "cancel_recovery",
+      "prompt": "创建 50×40×8 mm 的底座，中心在原点，并在中心沿 Z 轴钻一个直径 10 mm 的通孔。单位 mm。",
+      "cancel_on_tool": "*",
+      "recovery_prompt": "刚才的运行被用户停止。请读取当前脚本和模型状态，继续完成任务，并完成独立几何与尺寸验收。",
+      "repair_attempts": 1
+    },
+    {
+      "id": "visual_reference",
+      "category": "visual_reference",
+      "prompt": "按参考图 references/plate_top.png 的俯视轮廓建模，单位 mm：外轮廓 60×40 mm，厚 6 mm，中心在原点；两个直径 6 mm 的通孔位于长轴中心线上，孔心距中心各 15 mm。@references/plate_top.png",
+      "assets": [
+        "references/plate_top.png"
+      ],
+      "requires_vision": true,
+      "repair_attempts": 1
+    }
+  ]
+}

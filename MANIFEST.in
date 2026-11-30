@@ -1,0 +1,4 @@
+recursive-include cq_editor/assets/fonts *
+recursive-include cq_editor/assets/fea *.json
+recursive-include cq_editor/assets/plugins/robot-simulation *.json *.urdf *.md
+recursive-include cq_editor/assets/plugins *.json

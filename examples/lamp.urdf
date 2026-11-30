@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 悬臂式建筑师台灯 URDF；单位：米。由 NovaDes 台灯模型导出 -->
+<robot name="architect_lamp">
+  <material name="base_cast_iron">
+    <color rgba="0.180 0.180 0.200 1"/>
+  </material>
+  <material name="brushed_aluminum">
+    <color rgba="0.550 0.560 0.580 1"/>
+  </material>
+  <material name="shade_enamel">
+    <color rgba="0.900 0.880 0.820 1"/>
+  </material>
+  <material name="bulb_glass">
+    <color rgba="1.000 0.950 0.700 1"/>
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.000154935859 0.000000000000 0.007747697267" rpy="0 0 0"/>
+      <mass value="1.255462"/>
+      <inertia ixx="0.001077983" ixy="0.000000000" ixz="-0.000002091" iyy="0.001084780" iyz="0.000000000" izz="0.002097974"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link.stl"/>
+      </geometry>
+      <material name="base_cast_iron"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="stem_link">
+    <inertial>
+      <origin xyz="0.000000000000 0.000000000000 0.116710032748" rpy="0 0 0"/>
+      <mass value="0.145879"/>
+      <inertia ixx="0.000843616" ixy="0.000000000" ixz="0.000000000" iyy="0.000843616" iyz="0.000000000" izz="0.000005501"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/stem_link.stl"/>
+      </geometry>
+      <material name="brushed_aluminum"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/stem_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="arm_link">
+    <inertial>
+      <origin xyz="0.000000018869 0.064832910937 0.067873297895" rpy="0 0 0"/>
+      <mass value="0.162869"/>
+      <inertia ixx="0.001361789" ixy="0.000000000" ixz="0.000000000" iyy="0.000642553" iyz="-0.000667517" izz="0.000727398"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/arm_link.stl"/>
+      </geometry>
+      <material name="brushed_aluminum"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/arm_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="shade_link">
+    <inertial>
+      <origin xyz="0.000000000000 0.000000000000 -0.033533497830" rpy="0 0 0"/>
+      <mass value="0.223059"/>
+      <inertia ixx="0.000218338" ixy="0.000000000" ixz="0.000000000" iyy="0.000218338" iyz="0.000000000" izz="0.000271278"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/shade_link.stl"/>
+      </geometry>
+      <material name="shade_enamel"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/shade_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="bulb_link">
+    <inertial>
+      <origin xyz="0.000000000000 0.000000000000 0.000000000000" rpy="0 0 0"/>
+      <mass value="0.013938"/>
+      <inertia ixx="0.000000675" ixy="0.000000000" ixz="0.000000000" iyy="0.000000675" iyz="0.000000000" izz="0.000000675"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bulb_link.stl"/>
+      </geometry>
+      <material name="bulb_glass"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/bulb_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="base_to_stem" type="fixed">
+    <parent link="base_link"/>
+    <child link="stem_link"/>
+    <origin xyz="0.000000000000 0.000000000000 0.016000000000" rpy="0.000000000000 0.000000000000 0.000000000000"/>
+  </joint>
+  <joint name="elbow" type="revolute">
+    <parent link="stem_link"/>
+    <child link="arm_link"/>
+    <origin xyz="0.000000000000 0.000000000000 0.250000000000" rpy="0.000000000000 0.000000000000 0.000000000000"/>
+    <axis xyz="0.000 0.000 1.000"/>
+    <limit lower="-1.570796" upper="1.570796" effort="10" velocity="1"/>
+    <dynamics damping="0.05" friction="0.10"/>
+  </joint>
+  <joint name="wrist" type="revolute">
+    <parent link="arm_link"/>
+    <child link="shade_link"/>
+    <origin xyz="0.000000000000 0.162634559673 0.162634559673" rpy="0.785398163397 0.000000000000 0.000000000000"/>
+    <axis xyz="1.000 0.000 0.000"/>
+    <limit lower="-0.872665" upper="0.872665" effort="10" velocity="1"/>
+    <dynamics damping="0.05" friction="0.10"/>
+  </joint>
+  <joint name="shade_to_bulb" type="fixed">
+    <parent link="shade_link"/>
+    <child link="bulb_link"/>
+    <origin xyz="0.000000000000 0.000000000000 -0.018000000000" rpy="0.000000000000 0.000000000000 0.000000000000"/>
+  </joint>
+</robot>

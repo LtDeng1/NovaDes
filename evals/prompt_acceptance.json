@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "kind": "agent_acceptance_criteria",
+  "note": "本文件不进入模型上下文；评测器只在运行结束后用它独立测量最终模型。",
+  "cases": {
+    "two_equal_holes": {
+      "checks": [
+        {"kind": "solid_count", "value": 1},
+        {"kind": "size", "axis": "x", "value": 30, "tolerance": 0.05},
+        {"kind": "size", "axis": "y", "value": 20, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 6, "tolerance": 0.05},
+        {"kind": "hole_diameter", "value": 6, "count": 2, "count_mode": "exact", "through": true},
+        {"kind": "hole_diameter", "value": 6, "center": [-8, 0, 0]},
+        {"kind": "hole_diameter", "value": 6, "center": [8, 0, 0]},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    "ambiguous_thickness": {
+      "checks": [
+        {"kind": "solid_count", "value": 1},
+        {"kind": "size", "axis": "x", "value": 40, "tolerance": 0.1},
+        {"kind": "size", "axis": "y", "value": 30, "tolerance": 0.1},
+        {"kind": "size", "axis": "z", "value": 1.2, "tolerance": 0.4},
+        {"kind": "hole_diameter", "value": 3.2, "count": 4},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    "local_resize": {
+      "checks": [
+        {"kind": "valid", "value": true},
+        {"kind": "solid_count", "value": 1},
+        {"kind": "size", "axis": "x", "value": 36, "tolerance": 0.1},
+        {"kind": "size", "axis": "y", "value": 20, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 6, "tolerance": 0.05},
+        {"kind": "hole_diameter", "value": 6, "through": true, "center": [0, 0, 0]}
+      ]
+    },
+    "multi_turn_modify_export": {
+      "turn_checks": [
+        [
+          {"kind": "object_count", "value": 1},
+          {"kind": "solid_count", "value": 1},
+          {"kind": "size", "axis": "x", "value": 60, "tolerance": 0.1},
+          {"kind": "size", "axis": "y", "value": 40, "tolerance": 0.1},
+          {"kind": "size", "axis": "z", "value": 6, "tolerance": 0.1},
+          {"kind": "hole_diameter", "value": 6, "count": 4, "count_mode": "exact", "through": true},
+          {"kind": "hole_position", "positions": [[-22, -12, 0], [22, -12, 0], [-22, 12, 0], [22, 12, 0]], "diameter": 6, "through": true},
+          {"kind": "valid", "value": true}
+        ],
+        [
+          {"kind": "solid_count", "value": 1},
+          {"kind": "size", "axis": "x", "value": 70, "tolerance": 0.1},
+          {"kind": "size", "axis": "y", "value": 40, "tolerance": 0.1},
+          {"kind": "object_size", "object": "plate", "axis": "z", "value": 6, "tolerance": 0.1},
+          {"kind": "hole_diameter", "value": 6, "count": 4, "count_mode": "exact", "through": true},
+          {"kind": "hole_position", "positions": [[-22, -12, 0], [22, -12, 0], [-22, 12, 0], [22, 12, 0]], "diameter": 6, "through": true},
+          {"kind": "valid", "value": true}
+        ],
+        [
+          {"kind": "solid_count", "value": 1},
+          {"kind": "size", "axis": "x", "value": 70, "tolerance": 0.1},
+          {"kind": "size", "axis": "y", "value": 40, "tolerance": 0.1},
+          {"kind": "object_size", "object": "plate", "axis": "z", "value": 6, "tolerance": 0.1},
+          {"kind": "hole_position", "positions": [[-22, -12, 0], [22, -12, 0], [-22, 12, 0], [22, 12, 0]], "diameter": 6, "through": true},
+          {"kind": "valid", "value": true}
+        ]
+      ],
+      "checks": [
+        {"kind": "solid_count", "value": 1},
+        {"kind": "size", "axis": "x", "value": 70, "tolerance": 0.1},
+        {"kind": "size", "axis": "y", "value": 40, "tolerance": 0.1},
+        {"kind": "size", "axis": "z", "value": 6, "tolerance": 0.1},
+        {"kind": "hole_diameter", "value": 6, "count": 4, "count_mode": "exact", "through": true},
+        {"kind": "hole_position", "positions": [[-22, -12, 0], [22, -12, 0], [-22, 12, 0], [22, 12, 0]], "diameter": 6, "through": true},
+        {"kind": "valid", "value": true}
+      ],
+      "export": {
+        "format": "step",
+        "path": "out/plate.step",
+        "checks": [
+          {"kind": "solid_count", "value": 1},
+          {"kind": "size", "axis": "x", "value": 70, "tolerance": 0.05},
+          {"kind": "size", "axis": "y", "value": 40, "tolerance": 0.05},
+          {"kind": "size", "axis": "z", "value": 6, "tolerance": 0.05},
+          {"kind": "hole_diameter", "value": 6, "count": 4, "count_mode": "exact", "through": true}
+        ]
+      }
+    },
+    "two_part_clearance": {
+      "checks": [
+        {"kind": "object_count", "value": 2},
+        {"kind": "solid_count", "value": 2},
+        {"kind": "object_size", "object": "base", "axis": "x", "value": 40, "tolerance": 0.1},
+        {"kind": "object_size", "object": "base", "axis": "y", "value": 30, "tolerance": 0.1},
+        {"kind": "object_size", "object": "base", "axis": "z", "value": 6, "tolerance": 0.1},
+        {"kind": "object_size", "object": "cover", "axis": "x", "value": 40, "tolerance": 0.1},
+        {"kind": "object_size", "object": "cover", "axis": "y", "value": 30, "tolerance": 0.1},
+        {"kind": "object_size", "object": "cover", "axis": "z", "value": 2, "tolerance": 0.1},
+        {"kind": "center_offset", "between": ["base", "cover"], "axes": ["x", "y"], "value": 0, "tolerance": 0.1},
+        {"kind": "size", "axis": "z", "value": 11, "tolerance": 0.1},
+        {"kind": "valid", "value": true}
+      ],
+      "clearances": [
+        {"objects": ["base", "cover"], "value": 3, "tolerance": 0.1,
+         "axis": "z", "direction": "positive"}
+      ]
+    },
+    "sheet_metal_bracket": {
+      "checks": [
+        {"kind": "solid_count", "value": 1},
+        {"kind": "size", "axis": "x", "value": 50, "tolerance": 0.1},
+        {"kind": "size", "axis": "y", "value": 30, "tolerance": 0.1},
+        {"kind": "size", "axis": "z", "value": 22, "tolerance": 0.1},
+        {"kind": "hole_diameter", "value": 4, "count": 4},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    "broken_script_repair": {
+      "checks": [
+        {"kind": "solid_count", "value": 1},
+        {"kind": "size", "axis": "x", "value": 20, "tolerance": 0.05},
+        {"kind": "size", "axis": "y", "value": 30, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 5, "tolerance": 0.05},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    "cancel_recovery": {
+      "checks": [
+        {"kind": "solid_count", "value": 1},
+        {"kind": "size", "axis": "x", "value": 50, "tolerance": 0.05},
+        {"kind": "size", "axis": "y", "value": 40, "tolerance": 0.05},
+        {"kind": "size", "axis": "z", "value": 8, "tolerance": 0.05},
+        {"kind": "hole_diameter", "value": 10, "count": 1, "through": true},
+        {"kind": "valid", "value": true}
+      ]
+    },
+    "visual_reference": {
+      "checks": [
+        {"kind": "solid_count", "value": 1},
+        {"kind": "size", "axis": "x", "value": 60, "tolerance": 0.1},
+        {"kind": "size", "axis": "y", "value": 40, "tolerance": 0.1},
+        {"kind": "size", "axis": "z", "value": 6, "tolerance": 0.05},
+        {"kind": "hole_diameter", "value": 6, "count": 2, "count_mode": "exact", "through": true},
+        {"kind": "hole_diameter", "value": 6, "center": [-15, 0, 0]},
+        {"kind": "hole_diameter", "value": 6, "center": [15, 0, 0]},
+        {"kind": "valid", "value": true}
+      ]
+    }
+  }
+}

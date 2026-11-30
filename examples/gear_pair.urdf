@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 直齿轮副机器人（模数2，z20/z40，中心距60mm）；单位：米。由 NovaDes 齿轮副模型导出 -->
+<robot name="gear_pair">
+  <material name="cast_iron">
+    <color rgba="0.620 0.640 0.680 1"/>
+  </material>
+  <material name="steel_gear">
+    <color rgba="0.780 0.800 0.840 1"/>
+  </material>
+  <material name="brass_gear">
+    <color rgba="0.860 0.720 0.360 1"/>
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.040036728093 0.000000000000 -0.004000000000" rpy="0 0 0"/>
+      <mass value="0.788304"/>
+      <inertia ixx="0.000675960" ixy="0.000000000" ixz="0.000000000" iyy="0.001306024" iyz="0.000000000" izz="0.001973576"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/gear_pair/base_link.stl"/>
+      </geometry>
+      <material name="cast_iron"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/gear_pair/base_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="pinion_link">
+    <inertial>
+      <origin xyz="0.000000000000 0.000000000000 0.005000000000" rpy="0 0 0"/>
+      <mass value="0.085256"/>
+      <inertia ixx="0.000009955" ixy="0.000000000" ixz="0.000000000" iyy="0.000009955" iyz="0.000000000" izz="0.000018488"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/gear_pair/pinion_link.stl"/>
+      </geometry>
+      <material name="steel_gear"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/gear_pair/pinion_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="wheel_link">
+    <inertial>
+      <origin xyz="0.000000000000 0.000000000000 0.005000000000" rpy="0 0 0"/>
+      <mass value="0.371098"/>
+      <inertia ixx="0.000155898" ixy="0.000000000" ixz="0.000000000" iyy="0.000155898" iyz="0.000000000" izz="0.000305612"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/gear_pair/wheel_link.stl"/>
+      </geometry>
+      <material name="brass_gear"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/gear_pair/wheel_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="pinion_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="pinion_link"/>
+    <origin xyz="0.000000000000 0.000000000000 0.000000000000" rpy="0.000000000000 0.000000000000 0.000000000000"/>
+    <axis xyz="0.000 0.000 1.000"/>
+    <limit lower="-3.141593" upper="3.141593" effort="20" velocity="20"/>
+    <dynamics damping="0.01" friction="0.02"/>
+  </joint>
+  <joint name="wheel_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="wheel_link"/>
+    <origin xyz="0.060000000000 0.000000000000 0.000000000000" rpy="0.000000000000 0.000000000000 0.000000000000"/>
+    <axis xyz="0.000 0.000 1.000"/>
+    <limit lower="-3.141593" upper="3.141593" effort="20" velocity="20"/>
+    <dynamics damping="0.01" friction="0.02"/>
+    <mimic joint="pinion_joint" multiplier="-0.500000" offset="0.000000"/>
+  </joint>
+</robot>
