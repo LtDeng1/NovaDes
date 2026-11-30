@@ -11,19 +11,19 @@ from __future__ import annotations
 import json
 import threading
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ProviderConfig,
 )
-from cq_editor.agent.events import EventLog, EventSink
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.revisions import code_revision
-from cq_editor.agent.runtime import AgentRuntime
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.storage import SessionStore
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.events import EventLog, EventSink
+from novades.agent.loop import AgentLoop
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.revisions import code_revision
+from novades.agent.runtime import AgentRuntime
+from novades.agent.session import AgentSession
+from novades.agent.storage import SessionStore
+from novades.agent.tools.registry import build_default_registry
 from fault_support import (
     CheckpointEvalHost,
     HostDispatcher,

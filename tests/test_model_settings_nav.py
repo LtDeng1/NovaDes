@@ -7,7 +7,7 @@ import pytest
 
 pytest.importorskip("PySide6")
 
-from cq_editor.agent.profiles import ProviderProfile, seed_profiles  # noqa: E402
+from novades.agent.profiles import ProviderProfile, seed_profiles  # noqa: E402
 
 from model_settings_fakes import (  # noqa: E402
     ensure_app,

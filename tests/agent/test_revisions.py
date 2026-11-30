@@ -4,19 +4,19 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
-from cq_editor.agent.checkpoints import CheckpointStore
-from cq_editor.agent.contracts import AgentConfig, ToolCall, ToolContext
-from cq_editor.agent.revisions import (
+from novades.agent.checkpoints import CheckpointStore
+from novades.agent.contracts import AgentConfig, ToolCall, ToolContext
+from novades.agent.revisions import (
     code_revision,
     revision_from_result,
     revision_matches,
 )
-from cq_editor.agent.runtime import AgentRuntime
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tools.registry import build_default_registry
-from cq_editor.widgets.ai_cad_host_checkpoints import CheckpointMixin
-from cq_editor.widgets.ai_cad_host_editing import EditingMixin
-from cq_editor.widgets.ai_cad_host_run import RunMixin
+from novades.agent.runtime import AgentRuntime
+from novades.agent.session import AgentSession
+from novades.agent.tools.registry import build_default_registry
+from novades.widgets.ai_cad_host_checkpoints import CheckpointMixin
+from novades.widgets.ai_cad_host_editing import EditingMixin
+from novades.widgets.ai_cad_host_run import RunMixin
 
 CODE = "from build123d import *\nshow_object(Box(10, 20, 30))\n"
 

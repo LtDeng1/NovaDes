@@ -13,8 +13,8 @@ from pathlib import Path
 
 import pytest
 
-from cq_editor.agent.sph import analyze_sph
-from cq_editor.agent.sph.discovery import find_sph
+from novades.agent.sph import analyze_sph
+from novades.agent.sph.discovery import find_sph
 
 
 def _wsl_ok() -> bool:
@@ -80,9 +80,9 @@ def test_validate_gate_rejects_a_broken_deck(tmp_path):
 
 
 def test_real_frame_renders_to_a_coloured_point_cloud(tmp_path):
-    from cq_editor.agent.sph.post import read_frames
-    from cq_editor.agent.sph.viz import frame_cloud
-    from cq_editor.agent.sph.vtk_reader import read_vtk_frame
+    from novades.agent.sph.post import read_frames
+    from novades.agent.sph.viz import frame_cloud
+    from novades.agent.sph.vtk_reader import read_vtk_frame
 
     data = analyze_sph(
         {

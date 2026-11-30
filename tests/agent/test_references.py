@@ -7,14 +7,14 @@ from types import SimpleNamespace
 
 from build123d import Box
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.references import (
+from novades.agent.contracts import ToolContext
+from novades.agent.references import (
     face_references,
     object_fingerprint,
     object_references,
     resolve_face,
 )
-from cq_editor.agent.tools.references import ListReferencesTool
+from novades.agent.tools.references import ListReferencesTool
 
 
 def test_object_fingerprint_is_stable_and_content_based():

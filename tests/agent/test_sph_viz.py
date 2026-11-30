@@ -5,8 +5,8 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.viz import (
+from novades.agent.sph.common import SphError
+from novades.agent.sph.viz import (
     build_point_cloud,
     colormap,
     field_values,

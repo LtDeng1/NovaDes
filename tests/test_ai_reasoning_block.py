@@ -15,14 +15,14 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.widgets.ai_chat_message import AssistantMessageView  # noqa: E402
-from cq_editor.widgets.ai_chat_view import ChatView  # noqa: E402
-from cq_editor.widgets.ai_reasoning_body import (  # noqa: E402
+from novades.widgets.ai_chat_message import AssistantMessageView  # noqa: E402
+from novades.widgets.ai_chat_view import ChatView  # noqa: E402
+from novades.widgets.ai_reasoning_body import (  # noqa: E402
     STREAM_TAIL_CHARS,
     TRUNCATED_NOTICE,
 )
-from cq_editor.widgets.ai_reasoning_fit import CONTENT_MAX_HEIGHT  # noqa: E402
-from cq_editor.widgets.ai_reasoning_row import (  # noqa: E402
+from novades.widgets.ai_reasoning_fit import CONTENT_MAX_HEIGHT  # noqa: E402
+from novades.widgets.ai_reasoning_row import (  # noqa: E402
     SUMMARY_TAIL_CHARS,
     ReasoningRow,
 )

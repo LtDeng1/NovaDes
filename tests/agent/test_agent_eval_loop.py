@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from cq_editor.agent.contracts import AgentConfig, ProviderConfig, ToolCall
-from cq_editor.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
+from novades.agent.contracts import AgentConfig, ProviderConfig, ToolCall
+from novades.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
 from evals.agent_eval import run_sample
 from evals.agent_host import EvalCadHost
 

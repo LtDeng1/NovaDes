@@ -2,7 +2,7 @@
 """CAD read/inspect/export tools.
 
 Editor write and run tools live in :mod:`cad_write` and are re-exported here,
-so ``cq_editor.agent.tools.cad`` remains the stable entry point.
+so ``novades.agent.tools.cad`` remains the stable entry point.
 """
 from __future__ import annotations
 

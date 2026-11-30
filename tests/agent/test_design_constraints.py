@@ -4,25 +4,25 @@ from __future__ import annotations
 
 import threading
 
-from cq_editor.agent.context_budget import project_request
-from cq_editor.agent.contracts import (
+from novades.agent.context_budget import project_request
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ProviderConfig,
     ToolContext,
 )
-from cq_editor.agent.design_constraints import (
+from novades.agent.design_constraints import (
     merge_constraints,
     normalize,
     render_constraints,
 )
-from cq_editor.agent.events import EventLog, EventSink
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.prompt import build_system_prompt
-from cq_editor.agent.provider import ProviderDelta, ProviderDone
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.events import EventLog, EventSink
+from novades.agent.loop import AgentLoop
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.prompt import build_system_prompt
+from novades.agent.provider import ProviderDelta, ProviderDone
+from novades.agent.session import AgentSession
+from novades.agent.tools.registry import build_default_registry
 
 
 def _dimensions(data):

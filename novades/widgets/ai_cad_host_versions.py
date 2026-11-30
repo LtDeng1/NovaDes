@@ -5,7 +5,7 @@ Tracks which script revision the currently displayed model was rendered from.
 Both an agent run and a user F5 run emit ``debugger.sigRendered``; the handler
 records the editor revision at that moment, so inspection and export can tell
 whether the visible model still matches the live script.  The pure comparison
-lives in :mod:`cq_editor.agent.model_version`.
+lives in :mod:`novades.agent.model_version`.
 """
 from __future__ import annotations
 

@@ -12,13 +12,13 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.agent.contracts import AgentConfig  # noqa: E402
-from cq_editor.agent.profiles import (  # noqa: E402
+from novades.agent.contracts import AgentConfig  # noqa: E402
+from novades.agent.profiles import (  # noqa: E402
     activate_model,
     find_profile,
     seed_profiles,
 )
-from cq_editor.widgets.ai_model_menu import ModelMenuPopup  # noqa: E402
+from novades.widgets.ai_model_menu import ModelMenuPopup  # noqa: E402
 
 _APP = None
 
@@ -164,7 +164,7 @@ from types import SimpleNamespace  # noqa: E402
 
 from PySide6.QtWidgets import QWidget  # noqa: E402
 
-from cq_editor.widgets import ai_panel_model_menu  # noqa: E402
+from novades.widgets import ai_panel_model_menu  # noqa: E402
 
 
 class _Panel(QWidget):
@@ -190,7 +190,7 @@ class _Panel(QWidget):
         self.levels.append(level)
 
 
-from cq_editor.agent.reasoning import LEVELS  # noqa: E402
+from novades.agent.reasoning import LEVELS  # noqa: E402
 
 
 def test_model_button_opens_the_popup_above_the_chip():

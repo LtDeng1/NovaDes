@@ -14,9 +14,9 @@ import pytest
 from PySide6.QtGui import QImage
 from PySide6.QtWidgets import QDialog
 
-from cq_editor.agent.sph.viz import frame_cloud
-from cq_editor.utils import layout
-from cq_editor.widgets.viewer import OCCViewer
+from novades.agent.sph.viz import frame_cloud
+from novades.utils import layout
+from novades.widgets.viewer import OCCViewer
 
 # tests/agent/test_delivery_status.py forces QT_QPA_PLATFORM=offscreen at
 # import time; the offscreen platform never emits window exposure events,

@@ -6,8 +6,8 @@ import subprocess
 
 import pytest
 
-from cq_editor.agent.sph import runner
-from cq_editor.agent.sph.common import SphError, win_to_wsl
+from novades.agent.sph import runner
+from novades.agent.sph.common import SphError, win_to_wsl
 
 
 def test_windows_drive_paths_become_mnt_paths():

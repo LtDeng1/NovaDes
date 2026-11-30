@@ -3,10 +3,10 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.artifacts import ArtifactStore
-from cq_editor.agent.contracts import ToolCall, ToolContext, ToolResult, ToolRisk, ToolSpec
-from cq_editor.agent.revisions import code_revision
-from cq_editor.agent.tools.base import (
+from novades.agent.artifacts import ArtifactStore
+from novades.agent.contracts import ToolCall, ToolContext, ToolResult, ToolRisk, ToolSpec
+from novades.agent.revisions import code_revision
+from novades.agent.tools.base import (
     MAX_TOOL_CONTENT,
     FunctionTool,
     ToolArgumentError,
@@ -14,7 +14,7 @@ from cq_editor.agent.tools.base import (
     registry_with,
     validate_arguments,
 )
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.tools.registry import build_default_registry
 
 
 class FakeHost:

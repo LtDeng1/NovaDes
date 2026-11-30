@@ -9,7 +9,7 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QDialog, QLabel  # noqa: E402
 
-from cq_editor.agent.profiles import active_profile, find_profile  # noqa: E402
+from novades.agent.profiles import active_profile, find_profile  # noqa: E402
 
 from model_settings_fakes import (  # noqa: E402
     ensure_app,
@@ -80,7 +80,7 @@ def test_adding_a_model(store, monkeypatch):
             return "local-14b"
 
     monkeypatch.setattr(
-        "cq_editor.widgets.model_settings.editing.AddModelDialog", _Dialog
+        "novades.widgets.model_settings.editing.AddModelDialog", _Dialog
     )
     dialog._add_model()
     assert dialog.selected_profile().models == ["local-7b", "local-14b"]
@@ -137,7 +137,7 @@ def test_new_provider_is_appended_and_selected(store, monkeypatch):
             return ("内网", "http://10.1.1.1/v1", "model-x")
 
     monkeypatch.setattr(
-        "cq_editor.widgets.model_settings.editing.NewProviderDialog", _Dialog
+        "novades.widgets.model_settings.editing.NewProviderDialog", _Dialog
     )
     dialog._new_provider()
     profile = dialog.selected_profile()
@@ -155,7 +155,7 @@ def test_save_rejects_an_unconfigured_selection(store, monkeypatch):
     dialog.selected_profile().models = []
     warned = {}
     monkeypatch.setattr(
-        "cq_editor.widgets.model_settings.editing.QMessageBox.warning",
+        "novades.widgets.model_settings.editing.QMessageBox.warning",
         lambda *args, **kwargs: warned.setdefault("called", True),
     )
     dialog._save()

@@ -17,11 +17,11 @@ from ctypes import wintypes
 
 import pytest
 
-from cq_editor.agent.cad_process import run_script_process
-from cq_editor.agent.config import AgentConfigStore
-from cq_editor.agent.contracts import AgentConfig, ProviderConfig
-from cq_editor.agent.storage import document_key, same_document, workspace_key
-from cq_editor.agent.workspace_files import resolve_relative
+from novades.agent.cad_process import run_script_process
+from novades.agent.config import AgentConfigStore
+from novades.agent.contracts import AgentConfig, ProviderConfig
+from novades.agent.storage import document_key, same_document, workspace_key
+from novades.agent.workspace_files import resolve_relative
 
 pytestmark = pytest.mark.skipif(os.name != "nt", reason="Windows-only boundaries")
 
@@ -57,7 +57,7 @@ def _process_alive(pid):
 
 
 def test_dpapi_keeps_the_provider_key_out_of_config_json(tmp_path):
-    from cq_editor.agent.windows_credentials import protect, unprotect
+    from novades.agent.windows_credentials import protect, unprotect
 
     secret = "sk-windows-dpapi-boundary"
     encrypted = protect(secret)

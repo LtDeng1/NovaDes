@@ -6,15 +6,15 @@ import json
 import pytest
 import requests
 
-from cq_editor.agent.contracts import ProviderConfig, ToolSpec, ToolRisk
-from cq_editor.agent.provider import (
+from novades.agent.contracts import ProviderConfig, ToolSpec, ToolRisk
+from novades.agent.provider import (
     ProviderDelta,
     ProviderDone,
     ProviderError,
     ProviderReasoningDelta,
     ProviderToolCalls,
 )
-from cq_editor.agent.providers.openai_compat import OpenAICompatibleProvider
+from novades.agent.providers.openai_compat import OpenAICompatibleProvider
 
 
 class FakeResponse:

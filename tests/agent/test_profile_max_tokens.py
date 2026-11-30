@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.config import AgentConfigStore
-from cq_editor.agent.contracts import (
+from novades.agent.config import AgentConfigStore
+from novades.agent.contracts import (
     AgentConfig,
     DEFAULT_CONTEXT_WINDOW,
     DEFAULT_MAX_TOKENS,
@@ -13,8 +13,8 @@ from cq_editor.agent.contracts import (
     ProviderConfig,
     normalize_max_tokens,
 )
-from cq_editor.agent.model_options import ModelOptions
-from cq_editor.agent.profiles import (
+from novades.agent.model_options import ModelOptions
+from novades.agent.profiles import (
     ProviderProfile,
     activate_model,
     apply_active,

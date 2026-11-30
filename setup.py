@@ -21,10 +21,10 @@ def get_version(rel_path):
 
 setup(
     name="NovaDes",
-    version=get_version("cq_editor/_version.py"),
+    version=get_version("novades/_version.py"),
     packages=find_packages(),
     package_data={
-        "cq_editor": [
+        "novades": [
             "assets/fonts/*.ttf",
             "assets/fonts/OFL.txt",
             "assets/fea/*.json",
@@ -34,10 +34,10 @@ setup(
     },
     entry_points={
         "gui_scripts": [
-            "NovaDes = cq_editor.__main__:main",
-            "novades = cq_editor.__main__:main",
-            "cq-editor = cq_editor.__main__:main",
-            "CQ-editor = cq_editor.__main__:main",
+            "NovaDes = novades.__main__:main",
+            "novades = novades.__main__:main",
+            "cq-editor = novades.__main__:main",
+            "CQ-editor = novades.__main__:main",
         ]
     },
 )

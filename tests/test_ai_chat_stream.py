@@ -15,9 +15,9 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.theme import tokens_for  # noqa: E402
-from cq_editor.widgets.ai_chat_view import ChatView  # noqa: E402
-from cq_editor.widgets.ai_markdown import render_markdown  # noqa: E402
+from novades.theme import tokens_for  # noqa: E402
+from novades.widgets.ai_chat_view import ChatView  # noqa: E402
+from novades.widgets.ai_markdown import render_markdown  # noqa: E402
 
 _APP = None
 

@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.sph import discovery
-from cq_editor.agent.sph.common import SphError
+from novades.agent.sph import discovery
+from novades.agent.sph.common import SphError
 
 
 @pytest.fixture(autouse=True)

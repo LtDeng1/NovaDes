@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Isolated script runner for the CAD agent.
 
-Executed as ``python -m cq_editor.agent.cad_worker request.json response.json``
+Executed as ``python -m novades.agent.cad_worker request.json response.json``
 in a child process, mirroring the Debugger's injection rules (``show_object``,
 ``show``, ``debug``, ``rand_color``, ``log``, ``bd``/``build123d`` names, seed,
 script directory on ``sys.path``).  Geometry is exported as BREP so the parent

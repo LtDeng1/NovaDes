@@ -4,12 +4,12 @@ from __future__ import annotations
 
 import threading
 
-from cq_editor.agent.context_budget import project_request
-from cq_editor.agent.context_compact import (
+from novades.agent.context_budget import project_request
+from novades.agent.context_compact import (
     PROJECTION_MISSING_RESULT,
     normalize_tool_messages,
 )
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ProviderConfig,
@@ -19,13 +19,13 @@ from cq_editor.agent.contracts import (
     ToolRisk,
     ToolSpec,
 )
-from cq_editor.agent.events import EventLog, EventSink, EventType
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.provider import ProviderDone, ProviderToolCalls
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tool_runner import settle_unexecuted
-from cq_editor.agent.tools.base import FunctionTool, ToolRegistry
+from novades.agent.events import EventLog, EventSink, EventType
+from novades.agent.loop import AgentLoop
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.provider import ProviderDone, ProviderToolCalls
+from novades.agent.session import AgentSession
+from novades.agent.tool_runner import settle_unexecuted
+from novades.agent.tools.base import FunctionTool, ToolRegistry
 
 
 def _probe(arguments, ctx):

@@ -3,9 +3,9 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.contracts import ApprovalMode, ToolCall
-from cq_editor.agent.events import EventType
-from cq_editor.agent.provider import (
+from novades.agent.contracts import ApprovalMode, ToolCall
+from novades.agent.events import EventType
+from novades.agent.provider import (
     ProviderDelta,
     ProviderDone,
     ProviderError,

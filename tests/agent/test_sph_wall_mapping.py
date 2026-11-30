@@ -6,11 +6,11 @@ import numpy as np
 import pytest
 from build123d import Box, Cylinder
 
-from cq_editor.agent.fea.faces import FaceTable
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.curved_walls import facet_cylinder
-from cq_editor.agent.sph.geometry_study import parse_geometry_study
-from cq_editor.agent.sph.wall_mapping import map_walls
+from novades.agent.fea.faces import FaceTable
+from novades.agent.sph.common import SphError
+from novades.agent.sph.curved_walls import facet_cylinder
+from novades.agent.sph.geometry_study import parse_geometry_study
+from novades.agent.sph.wall_mapping import map_walls
 
 
 def _ft(shape, name="o"):

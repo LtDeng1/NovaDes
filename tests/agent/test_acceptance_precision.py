@@ -11,10 +11,10 @@ import json
 import pytest
 from build123d import Box, Cylinder
 
-from cq_editor.agent.contracts import ToolCall, ToolContext
-from cq_editor.agent.geometry import describe_objects
-from cq_editor.agent.tools.acceptance import CheckAcceptanceTool
-from cq_editor.agent.tools.base import ToolRegistry
+from novades.agent.contracts import ToolCall, ToolContext
+from novades.agent.geometry import describe_objects
+from novades.agent.tools.acceptance import CheckAcceptanceTool
+from novades.agent.tools.base import ToolRegistry
 
 VERSION = {
     "script_revision": "r1",

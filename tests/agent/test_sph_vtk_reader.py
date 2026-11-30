@@ -5,8 +5,8 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.vtk_reader import read_vtk_frame
+from novades.agent.sph.common import SphError
+from novades.agent.sph.vtk_reader import read_vtk_frame
 
 VTK = """# vtk DataFile Version 3.0
 SPH Particle Data

@@ -5,7 +5,7 @@ import json
 import threading
 import time
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ChatMessage,
@@ -14,11 +14,11 @@ from cq_editor.agent.contracts import (
     ToolCall,
     ToolResult,
 )
-from cq_editor.agent.events import EventType
-from cq_editor.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
-from cq_editor.agent.runtime import AgentRuntime
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.storage import SessionStore
+from novades.agent.events import EventType
+from novades.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
+from novades.agent.runtime import AgentRuntime
+from novades.agent.session import AgentSession
+from novades.agent.storage import SessionStore
 
 TERMINAL = (
     EventType.RUN_COMPLETED,

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.context_compact import fit_messages, messages_cost
+from novades.agent.context_compact import fit_messages, messages_cost
 
 
 def test_fit_messages_shrinks_oversized_tool_arguments_without_mutating_input():

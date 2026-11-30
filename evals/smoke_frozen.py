@@ -8,7 +8,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from cq_editor.agent.worker_entry import CAD_WORKER, GEOMETRY_WORKER
+from novades.agent.worker_entry import CAD_WORKER, GEOMETRY_WORKER
 
 
 def _request(command, module, payload, folder):

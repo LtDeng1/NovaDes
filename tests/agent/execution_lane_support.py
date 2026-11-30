@@ -5,14 +5,14 @@ from __future__ import annotations
 import threading
 from types import SimpleNamespace
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     ToolCall,
     ToolRisk,
     ToolSpec,
 )
-from cq_editor.agent.tools.base import FunctionTool, registry_with
-from cq_editor.widgets import ai_agent_tool_dispatch as dispatch_module
-from cq_editor.widgets.ai_agent_tool_dispatch import ToolDispatchMixin
+from novades.agent.tools.base import FunctionTool, registry_with
+from novades.widgets import ai_agent_tool_dispatch as dispatch_module
+from novades.widgets.ai_agent_tool_dispatch import ToolDispatchMixin
 
 WORKSPACE = "D:/ws"
 

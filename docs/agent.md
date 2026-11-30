@@ -20,9 +20,9 @@ AgentLoop ─── OpenAICompatibleProvider (SSE / non-stream)
 ToolRegistry ── CAD tools ── CadHost ── NovaDes widgets
 ```
 
-- `cq_editor/agent/` 是不依赖 PySide6 的领域核心，可用假 provider 和假 CAD host
+- `novades/agent/` 是不依赖 PySide6 的领域核心，可用假 provider 和假 CAD host
   单元测试。
-- `cq_editor/widgets/ai_agent_controller.py` 负责把工作线程里的工具调用编组回
+- `novades/widgets/ai_agent_controller.py` 负责把工作线程里的工具调用编组回
   Qt 主线程，并把 runtime 事件转成 Qt 信号。
 - UI 只消费事件，不直接修改会话状态；模型输出、工具结果和审批都记录在
   `AgentSession` 中。
@@ -263,7 +263,7 @@ C3D8 网格、固定一端并施加端部点载荷，只适合比较载荷/尺�
   支持面力 `force`（`vector_N`）、压力 `pressure`（`pressure_MPa`，正值压入
   表面）以及 `gravity` / `acceleration`（`vector_g`，单位 g）。面力按二次三角形
   一致节点力分配，体载荷按单元体积和材料密度计算。
-- **材料**：`cq_editor/assets/fea/materials.json` 内置 steel、stainless、
+- **材料**：`novades/assets/fea/materials.json` 内置 steel、stainless、
   aluminum、titanium、brass、ABS、PLA、Nylon；也可在 `material` 或按零件的
   `parts` 中直接给出 `E_MPa`、`nu`、`yield_MPa`、`density_t_per_mm3`。单位为
   mm、N、MPa、t/mm³。

@@ -2,7 +2,7 @@
 
 The sample is a preview of the plugin rather than part of a task's model, so
 a new model takes over the shared viewport while the dock stays open.  Mixed
-into :class:`~cq_editor.robot_simulation.panel.RobotDock`.
+into :class:`~novades.robot_simulation.panel.RobotDock`.
 """
 
 

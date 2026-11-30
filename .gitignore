@@ -102,7 +102,7 @@ venv.bak/
 
 # mypy
 .mypy_cache/
-/cq_editor/assets/plugins/calculix/runtime/
+/novades/assets/plugins/calculix/runtime/
 
 # NovaDes local and generated artifacts
 graphify-out/

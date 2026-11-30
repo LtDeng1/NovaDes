@@ -13,20 +13,20 @@ from dataclasses import replace
 
 import pytest
 
-from cq_editor.agent.config import AgentConfigStore
-from cq_editor.agent.contracts import (
+from novades.agent.config import AgentConfigStore
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ToolResult,
     ToolSpec,
 )
-from cq_editor.agent.events import EventLog, EventSink
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.provider_turn import read_turn
-from cq_editor.agent.providers.openai_compat import OpenAICompatibleProvider
-from cq_editor.agent.run_budget import usage_tokens
-from cq_editor.agent.session import AgentSession
+from novades.agent.events import EventLog, EventSink
+from novades.agent.loop import AgentLoop
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.provider_turn import read_turn
+from novades.agent.providers.openai_compat import OpenAICompatibleProvider
+from novades.agent.run_budget import usage_tokens
+from novades.agent.session import AgentSession
 
 pytestmark = pytest.mark.live
 

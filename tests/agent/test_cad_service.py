@@ -10,9 +10,9 @@ from types import SimpleNamespace
 import pytest
 from build123d import Box, Compound, Cylinder, Pos, export_step
 
-from cq_editor.widgets import ai_cad_host as host_module
-import cq_editor.widgets.ai_agent_execution as service_module
-from cq_editor.widgets.ai_agent_execution import CadToolService
+from novades.widgets import ai_cad_host as host_module
+import novades.widgets.ai_agent_execution as service_module
+from novades.widgets.ai_agent_execution import CadToolService
 
 
 class _Node:
@@ -137,7 +137,7 @@ def test_host_export_input_and_finish_are_separate_steps(tmp_path, monkeypatch):
 
 
 def test_step_export_reads_deliverable_back_for_the_snapshot_revision(tmp_path):
-    from cq_editor.agent.documents import report_document
+    from novades.agent.documents import report_document
 
     plate = Box(70, 40, 6)
     hole_positions = {(x, y) for x in (-22, 22) for y in (-12, 12)}
@@ -225,7 +225,7 @@ def test_step_export_keeps_existing_delivery_on_failure(tmp_path, monkeypatch, f
 
 
 def test_host_reads_enabled_solver_plugin_from_the_real_store(tmp_path):
-    from cq_editor.plugins import PluginStore
+    from novades.plugins import PluginStore
 
     market = tmp_path / "market"
     plugin_dir = market / "calculix"

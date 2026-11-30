@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.contracts import ToolCall, ToolResult, ToolRisk
-from cq_editor.agent.retry import RepeatGuard
+from novades.agent.contracts import ToolCall, ToolResult, ToolRisk
+from novades.agent.retry import RepeatGuard
 
 
 def _failing_result():

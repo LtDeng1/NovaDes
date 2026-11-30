@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.acceptance import evaluate_acceptance, parse_criteria
-from cq_editor.agent.acceptance_summary import summarize_acceptance
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.tools.acceptance import CheckAcceptanceTool
+from novades.agent.acceptance import evaluate_acceptance, parse_criteria
+from novades.agent.acceptance_summary import summarize_acceptance
+from novades.agent.contracts import ToolContext
+from novades.agent.tools.acceptance import CheckAcceptanceTool
 
 
 REPORT = {

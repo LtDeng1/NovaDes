@@ -8,11 +8,11 @@ import threading
 import pytest
 from build123d import Box, Location
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.dfm import check_dfm
-from cq_editor.agent.dfm.measure import measure_overhang, sampled_wall
-from cq_editor.agent.tools.dfm import CheckDfmTool
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.contracts import ToolContext
+from novades.agent.dfm import check_dfm
+from novades.agent.dfm.measure import measure_overhang, sampled_wall
+from novades.agent.tools.dfm import CheckDfmTool
+from novades.agent.tools.registry import build_default_registry
 
 
 def _items(shape, name="part"):

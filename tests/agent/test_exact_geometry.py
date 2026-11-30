@@ -8,8 +8,8 @@ import threading
 import pytest
 from build123d import Box, Location
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.exact_geometry import (
+from novades.agent.contracts import ToolContext
+from novades.agent.exact_geometry import (
     closest_points,
     free_edges,
     is_sound,
@@ -19,10 +19,10 @@ from cq_editor.agent.exact_geometry import (
     signed_volume,
     topology_errors,
 )
-from cq_editor.agent.exact_report import check_objects
-from cq_editor.agent.geometry_check_process import run_geometry_check_process
-from cq_editor.agent.tools.exact import CheckGeometryTool
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.exact_report import check_objects
+from novades.agent.geometry_check_process import run_geometry_check_process
+from novades.agent.tools.exact import CheckGeometryTool
+from novades.agent.tools.registry import build_default_registry
 
 
 def test_exact_queries_measure_distance_overlap_and_mass():

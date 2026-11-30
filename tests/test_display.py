@@ -1,6 +1,6 @@
 import pytest
 
-from cq_editor.display import DisplayMode, GlobalMode, effective_mode
+from novades.display import DisplayMode, GlobalMode, effective_mode
 
 
 def test_hidden_survives_every_global_mode():

@@ -11,10 +11,10 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 from PySide6.QtCore import QObject, Signal  # noqa: E402
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.pages import PluginMarketPage  # noqa: E402
-from cq_editor.pages.solver_import_dialog import SolverImportDialog  # noqa: E402
-from cq_editor.pages.solver_import_form import SolverImportForm  # noqa: E402
-from cq_editor.plugins import PluginStore  # noqa: E402
+from novades.pages import PluginMarketPage  # noqa: E402
+from novades.pages.solver_import_dialog import SolverImportDialog  # noqa: E402
+from novades.pages.solver_import_form import SolverImportForm  # noqa: E402
+from novades.plugins import PluginStore  # noqa: E402
 from solver_import_fixtures import install_other_family  # noqa: E402
 
 FOUND = {"state": "found", "message": "已找到 CalculiX，可运行于WSL。", "detail": "/usr/bin/ccx"}
@@ -251,7 +251,7 @@ def test_an_import_with_no_home_lands_in_the_test_folder(_qapp, tmp_path):
     real one is absent."""
     from pathlib import Path
 
-    from cq_editor.plugins import default_plugins_path, solver_import
+    from novades.plugins import default_plugins_path, solver_import
 
     assert Path(default_plugins_path()).is_relative_to(tmp_path)
     assert solver_import.default_root().is_relative_to(tmp_path)
@@ -274,7 +274,7 @@ def test_the_wizard_button_is_hidden_on_the_skills_tab(_qapp, tmp_path):
 def test_the_real_checker_delivers_its_result_from_a_thread(_qapp, tmp_path):
     from PySide6.QtCore import QEventLoop, QTimer
 
-    from cq_editor.pages.solver_checker import SolverChecker
+    from novades.pages.solver_checker import SolverChecker
 
     checker = SolverChecker()
     loop = QEventLoop()

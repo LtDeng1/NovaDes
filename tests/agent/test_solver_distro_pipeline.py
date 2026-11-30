@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.sph import discovery, pipeline
+from novades.agent.sph import discovery, pipeline
 
 
 @pytest.fixture(autouse=True)

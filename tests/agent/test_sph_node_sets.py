@@ -5,8 +5,8 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.node_sets import (
+from novades.agent.sph.common import SphError
+from novades.agent.sph.node_sets import (
     node_set_cards,
     parse_node_sets,
     select_uids,

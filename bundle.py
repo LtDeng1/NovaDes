@@ -2,7 +2,7 @@ from sys import platform
 from path import Path
 from os import system
 from shutil import make_archive
-from cq_editor import __version__ as version
+from novades import __version__ as version
 
 out_p = Path("dist/CQ-editor")
 out_p.rmtree_p()

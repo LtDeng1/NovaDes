@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.acceptance import evaluate_acceptance, parse_criteria
-from cq_editor.agent.contracts import ToolCall, ToolContext
-from cq_editor.agent.tools.acceptance import CheckAcceptanceTool
-from cq_editor.agent.tools.base import ToolRegistry
+from novades.agent.acceptance import evaluate_acceptance, parse_criteria
+from novades.agent.contracts import ToolCall, ToolContext
+from novades.agent.tools.acceptance import CheckAcceptanceTool
+from novades.agent.tools.base import ToolRegistry
 
 REPORT = {
     "objects": [
@@ -126,7 +126,7 @@ def test_hole_count_ignores_external_cylinder_radii():
 
 def test_acceptance_counts_two_equal_holes_in_one_solid():
     from build123d import Box, Cylinder, Pos
-    from cq_editor.agent.geometry import describe_objects
+    from novades.agent.geometry import describe_objects
 
     plate = Box(30, 20, 6) - Pos(-8, 0, 0) * Cylinder(3, 10)
     plate -= Pos(8, 0, 0) * Cylinder(3, 10)
@@ -258,7 +258,7 @@ def test_use_saved_parameter_tolerance_instead_of_model_supplied_value():
 
 def test_coaxial_blind_holes_across_a_solid_web_count_separately():
     from build123d import Box, Cylinder, Pos
-    from cq_editor.agent.geometry import describe_objects
+    from novades.agent.geometry import describe_objects
 
     plate = Box(30, 20, 10) - Pos(0, 0, -5) * Cylinder(3, 6)
     plate -= Pos(0, 0, 5) * Cylinder(3, 6)

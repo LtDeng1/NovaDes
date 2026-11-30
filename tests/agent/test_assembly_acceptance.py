@@ -15,9 +15,9 @@ from pathlib import Path
 import pytest
 from build123d import Box, Pos
 
-from cq_editor.agent.acceptance import evaluate_acceptance, parse_criteria
-from cq_editor.agent.acceptance_measure import measure_for_acceptance
-from cq_editor.agent.geometry import describe_objects
+from novades.agent.acceptance import evaluate_acceptance, parse_criteria
+from novades.agent.acceptance_measure import measure_for_acceptance
+from novades.agent.geometry import describe_objects
 from evals.runner import measure_clearances, run_model
 
 ROOT = Path(__file__).resolve().parents[2]

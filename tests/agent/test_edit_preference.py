@@ -7,8 +7,8 @@ change is a product regression, not just wording.
 """
 from __future__ import annotations
 
-from cq_editor.agent.prompt_base import BASE_SYSTEM_PROMPT, CHECK_GUIDANCE
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.prompt_base import BASE_SYSTEM_PROMPT, CHECK_GUIDANCE
+from novades.agent.tools.registry import build_default_registry
 
 
 def _specs():

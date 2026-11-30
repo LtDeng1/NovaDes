@@ -3,8 +3,8 @@ from __future__ import annotations
 
 import sys
 
-CAD_WORKER = "cq_editor.agent.cad_worker"
-GEOMETRY_WORKER = "cq_editor.agent.geometry_check_worker"
+CAD_WORKER = "novades.agent.cad_worker"
+GEOMETRY_WORKER = "novades.agent.geometry_check_worker"
 
 
 def worker_command(module: str, *arguments: str) -> list[str]:

@@ -8,8 +8,8 @@ import sys
 
 import pytest
 
-from cq_editor.agent import sandbox, sandbox_windows
-from cq_editor.agent.cad_process import run_script_process
+from novades.agent import sandbox, sandbox_windows
+from novades.agent.cad_process import run_script_process
 
 
 @pytest.fixture(autouse=True)
@@ -187,11 +187,11 @@ def test_windows_job_failure_falls_back_with_a_warning(tmp_path, fake_job):
 
 @pytest.mark.skipif(sys.platform != "win32", reason="uses Windows paths")
 def test_windows_wsl_sandbox_exposes_only_the_selected_windows_folders(tmp_path, monkeypatch):
-    from cq_editor.agent.sph.common import win_to_wsl
+    from novades.agent.sph.common import win_to_wsl
 
     monkeypatch.setenv("NOVADES_WSL_CAD_DISTRO", "NovaDes-CAD")
     monkeypatch.setenv("NOVADES_WSL_CAD_PYTHON", "/opt/novades/bin/python")
-    worker = tmp_path / "project" / "cq_editor" / "agent" / "cad_worker.py"
+    worker = tmp_path / "project" / "novades" / "agent" / "cad_worker.py"
     worker.parent.mkdir(parents=True)
     worker.touch()
     run = tmp_path / "run"

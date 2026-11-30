@@ -8,16 +8,16 @@ from types import SimpleNamespace
 import pytest
 from build123d import Box
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.fea import analysis
-from cq_editor.agent.fea.beam import generate_cantilever_deck
-from cq_editor.agent.fea.calculix import (
+from novades.agent.contracts import ToolContext
+from novades.agent.fea import analysis
+from novades.agent.fea.beam import generate_cantilever_deck
+from novades.agent.fea.calculix import (
     FeaError,
     find_solver,
     parse_dat,
     plugin_solver_candidates,
 )
-from cq_editor.agent.tools.fea import RunFeaTool
+from novades.agent.tools.fea import RunFeaTool
 
 
 def test_deck_has_a_structured_hex_mesh_and_boundary_sets(tmp_path):

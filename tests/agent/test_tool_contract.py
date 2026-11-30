@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import threading
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     ApprovalMode,
     ProviderConfig,
     ToolCall,
@@ -13,20 +13,20 @@ from cq_editor.agent.contracts import (
     ToolResult,
     ToolSpec,
 )
-from cq_editor.agent.events import EventLog, EventSink, EventType
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.provider import (
+from novades.agent.events import EventLog, EventSink, EventType
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.provider import (
     ProviderDone,
     ProviderToolCallDelta,
     ProviderToolCalls,
 )
-from cq_editor.agent.provider_turn import read_turn
-from cq_editor.agent.providers.openai_compat import OpenAICompatibleProvider
-from cq_editor.agent.providers.tool_arguments import finish_tool_calls
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tool_runner import handle_call
-from cq_editor.agent.tools.base import FunctionTool, registry_with
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.provider_turn import read_turn
+from novades.agent.providers.openai_compat import OpenAICompatibleProvider
+from novades.agent.providers.tool_arguments import finish_tool_calls
+from novades.agent.session import AgentSession
+from novades.agent.tool_runner import handle_call
+from novades.agent.tools.base import FunctionTool, registry_with
+from novades.agent.tools.registry import build_default_registry
 from tool_contract_support import make_call, make_ctx
 
 

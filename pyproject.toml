@@ -35,10 +35,10 @@ classifiers = [
 ]
 
 [project.scripts]
-NovaDes = "cq_editor.cqe_run:main"
-novades = "cq_editor.cqe_run:main"
-CQ-editor = "cq_editor.cqe_run:main"
-cq-editor = "cq_editor.cqe_run:main"
+NovaDes = "novades.cqe_run:main"
+novades = "novades.cqe_run:main"
+CQ-editor = "novades.cqe_run:main"
+cq-editor = "novades.cqe_run:main"
 
 [project.optional-dependencies]
 fea = [
@@ -61,7 +61,7 @@ dev = [
 ]
 
 [tool.setuptools.package-data]
-cq_editor = ["assets/fonts/*.ttf", "assets/fonts/OFL.txt", "assets/fea/*.json", "assets/plugins/*/plugin.json", "assets/plugins/robot-simulation/*"]
+novades = ["assets/fonts/*.ttf", "assets/fonts/OFL.txt", "assets/fea/*.json", "assets/plugins/*/plugin.json", "assets/plugins/robot-simulation/*"]
 
 [project.urls]
 Repository = "https://github.com/LtDeng1/NovaDes"

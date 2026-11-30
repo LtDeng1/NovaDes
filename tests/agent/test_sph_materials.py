@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.materials import (
+from novades.agent.sph.common import SphError
+from novades.agent.sph.materials import (
     material_cards,
     preset_names,
     resolve_material,

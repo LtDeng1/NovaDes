@@ -8,13 +8,13 @@ from pathlib import Path
 
 from build123d import Box, export_brep
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.documents import (
+from novades.agent.contracts import ToolContext
+from novades.agent.documents import (
     DocumentCache,
     DocumentError,
     report_document,
 )
-from cq_editor.agent.tools.documents import InspectDocumentTool
+from novades.agent.tools.documents import InspectDocumentTool
 
 
 def _brep(path: Path, size: tuple[float, float, float] = (10, 20, 30)) -> Path:

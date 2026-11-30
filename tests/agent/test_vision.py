@@ -5,22 +5,22 @@ from __future__ import annotations
 import base64
 import threading
 
-from cq_editor.agent.attachments import (
+from novades.agent.attachments import (
     expand_attachments,
     format_attachment_token,
 )
-from cq_editor.agent.config import AgentConfigStore
-from cq_editor.agent.context_budget import project_request
-from cq_editor.agent.contracts import AgentConfig, ApprovalMode, ProviderConfig
-from cq_editor.agent.events import EventLog, EventSink
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.messages import ChatMessage
-from cq_editor.agent.model_options import INPUT_IMAGE, INPUT_TEXT, ModelOptions
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.profiles import ProviderProfile, apply_active
-from cq_editor.agent.provider import ProviderDelta, ProviderDone
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tools.base import ToolRegistry
+from novades.agent.config import AgentConfigStore
+from novades.agent.context_budget import project_request
+from novades.agent.contracts import AgentConfig, ApprovalMode, ProviderConfig
+from novades.agent.events import EventLog, EventSink
+from novades.agent.loop import AgentLoop
+from novades.agent.messages import ChatMessage
+from novades.agent.model_options import INPUT_IMAGE, INPUT_TEXT, ModelOptions
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.profiles import ProviderProfile, apply_active
+from novades.agent.provider import ProviderDelta, ProviderDone
+from novades.agent.session import AgentSession
+from novades.agent.tools.base import ToolRegistry
 
 PNG = base64.b64decode(
     "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
@@ -196,7 +196,7 @@ def test_projection_caps_image_count_and_reports_oversized_files(tmp_path, monke
     assert len([p for p in parts if p["type"] == "image_url"]) == 4
     assert any("最多附加" in p.get("text", "") for p in parts if p["type"] == "text")
 
-    import cq_editor.agent.images as images_module
+    import novades.agent.images as images_module
 
     monkeypatch.setattr(images_module, "MAX_TOTAL_BYTES", 10)
     limited = project_request(

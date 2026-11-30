@@ -17,11 +17,11 @@ except Exception:
     pass
 
 if __name__ == "__main__":
-    from cq_editor.agent.worker_entry import dispatch
+    from novades.agent.worker_entry import dispatch
 
     worker_exit = dispatch(sys.argv[1:])
     if worker_exit is not None:
         raise SystemExit(worker_exit)
-    from cq_editor.cqe_run import main
+    from novades.cqe_run import main
 
     main()

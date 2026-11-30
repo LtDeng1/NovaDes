@@ -8,13 +8,13 @@ from OCP.AIS import AIS_ViewCube, AIS_ViewCubeOwner, AIS_ColoredShape
 from OCP.BRepPrimAPI import BRepPrimAPI_MakeBox
 from OCP.V3d import V3d_TypeOfOrientation
 
-from cq_editor.utils import layout
-from cq_editor.widgets.navigation_cube import (
+from novades.utils import layout
+from novades.widgets.navigation_cube import (
     NavigationCube,
     RotationArrow,
     CORNER_OFFSET,
 )
-from cq_editor.widgets.viewer import OCCViewer
+from novades.widgets.viewer import OCCViewer
 
 
 def test_hit_region():
@@ -212,7 +212,7 @@ def test_arrow_hover_fill(viewer):
 
     from OCP.Quantity import Quantity_Color
 
-    from cq_editor.widgets.navigation_cube import (
+    from novades.widgets.navigation_cube import (
         ARROW_INNER_RADIUS,
         ARROW_OUTER_RADIUS,
         ARROW_TAIL_ANGLE,

@@ -6,11 +6,11 @@ import json
 
 import pytest
 
-from cq_editor.agent import config as config_module
-from cq_editor.agent import credential_store
-from cq_editor.agent.config import AgentConfigStore
-from cq_editor.agent.contracts import AgentConfig, ProviderConfig
-from cq_editor.agent.profiles import ProviderProfile
+from novades.agent import config as config_module
+from novades.agent import credential_store
+from novades.agent.config import AgentConfigStore
+from novades.agent.contracts import AgentConfig, ProviderConfig
+from novades.agent.profiles import ProviderProfile
 
 
 class FakeKeyring:

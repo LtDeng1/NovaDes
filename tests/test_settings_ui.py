@@ -14,9 +14,9 @@ from PySide6.QtWidgets import QApplication, QMainWindow  # noqa: E402
 
 from pyqtgraph.parametertree import Parameter  # noqa: E402
 
-from cq_editor.preferences import PreferencesTreeItem, PreferencesWidget  # noqa: E402
-from cq_editor.settings import SettingsDialog  # noqa: E402
-from cq_editor.settings.controls import ToggleSwitch  # noqa: E402
+from novades.preferences import PreferencesTreeItem, PreferencesWidget  # noqa: E402
+from novades.settings import SettingsDialog  # noqa: E402
+from novades.settings.controls import ToggleSwitch  # noqa: E402
 
 _APP = None
 
@@ -146,8 +146,8 @@ def test_agent_section_rows(_qapp):
 def test_approval_mode_updates_composer_chip(_qapp):
     from PySide6.QtWidgets import QToolButton
 
-    from cq_editor.agent.contracts import ApprovalMode
-    from cq_editor.widgets.ai_agent_presenter import AgentPresenter
+    from novades.agent.contracts import ApprovalMode
+    from novades.widgets.ai_agent_presenter import AgentPresenter
 
     class _Controller:
         busy = False

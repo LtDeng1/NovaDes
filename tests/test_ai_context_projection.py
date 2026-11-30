@@ -2,10 +2,10 @@
 """Context readout arithmetic: projection, compaction and the raw fallback."""
 from __future__ import annotations
 
-from cq_editor.agent.contracts import ToolCall
-from cq_editor.agent.events import EventType
-from cq_editor.agent.session import AgentSession
-from cq_editor.widgets.ai_context_projection import (
+from novades.agent.contracts import ToolCall
+from novades.agent.events import EventType
+from novades.agent.session import AgentSession
+from novades.widgets.ai_context_projection import (
     build_readout,
     latest_projection_stats,
     projection_usage,

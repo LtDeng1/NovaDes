@@ -6,9 +6,9 @@ import json
 from pathlib import Path
 from types import SimpleNamespace
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.tools.viewport import CaptureViewportTool
-from cq_editor.widgets.ai_cad_host_viewport import ViewportMixin
+from novades.agent.contracts import ToolContext
+from novades.agent.tools.viewport import CaptureViewportTool
+from novades.widgets.ai_cad_host_viewport import ViewportMixin
 
 
 class _CaptureHost:

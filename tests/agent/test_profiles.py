@@ -5,9 +5,9 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.config import AgentConfigStore
-from cq_editor.agent.contracts import AgentConfig, ProviderConfig
-from cq_editor.agent.profiles import (
+from novades.agent.config import AgentConfigStore
+from novades.agent.contracts import AgentConfig, ProviderConfig
+from novades.agent.profiles import (
     ProviderProfile,
     activate_model,
     active_profile,
@@ -274,7 +274,7 @@ def test_apply_active_projects_the_reasoning_level():
 
 
 def test_activate_reasoning_sets_it_for_the_active_model():
-    from cq_editor.agent.profiles import activate_reasoning
+    from novades.agent.profiles import activate_reasoning
 
     config = AgentConfig()
     seed_profiles(config)

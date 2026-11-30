@@ -8,7 +8,7 @@ import time
 
 from build123d import import_brep
 
-from cq_editor.agent.cad_process import run_script_process
+from novades.agent.cad_process import run_script_process
 
 
 def _cleanup(outcome):

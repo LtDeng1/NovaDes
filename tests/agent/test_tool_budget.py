@@ -4,15 +4,15 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.artifacts import ArtifactStore
-from cq_editor.agent.contracts import (
+from novades.agent.artifacts import ArtifactStore
+from novades.agent.contracts import (
     ToolCancelMode,
     ToolRisk,
     ToolSideEffectScope,
     ToolSpec,
 )
-from cq_editor.agent.tools.base import FunctionTool, registry_with
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.tools.base import FunctionTool, registry_with
+from novades.agent.tools.registry import build_default_registry
 from tool_contract_support import make_call, make_ctx, text_result
 
 

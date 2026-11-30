@@ -12,7 +12,7 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.automations import (  # noqa: E402
+from novades.automations import (  # noqa: E402
     KIND_DAILY,
     KIND_INTERVAL,
     KIND_WEEKLY,
@@ -65,8 +65,8 @@ def test_due_automation_records_only_the_corresponding_run(_qapp, tmp_path, monk
 
     from PySide6.QtCore import QObject, Signal
 
-    from cq_editor.agent.events import AgentEvent, EventType
-    from cq_editor.pages import automation_runner
+    from novades.agent.events import AgentEvent, EventType
+    from novades.pages import automation_runner
 
     store = AutomationStore(tmp_path / "automations.json")
     record = store.create("Check", "Inspect geometry", Schedule(), "target")
@@ -121,7 +121,7 @@ def test_due_automation_records_only_the_corresponding_run(_qapp, tmp_path, monk
 
 
 def test_page_lists_creates_and_filters(_qapp, tmp_path):
-    from cq_editor.pages import AutomationsPage
+    from novades.pages import AutomationsPage
 
     store = AutomationStore(tmp_path / "automations.json")
     page = AutomationsPage(store, [])
@@ -147,7 +147,7 @@ def test_page_lists_creates_and_filters(_qapp, tmp_path):
 
 
 def test_template_prefills_a_new_record(_qapp, tmp_path):
-    from cq_editor.pages import AutomationsPage
+    from novades.pages import AutomationsPage
 
     store = AutomationStore(tmp_path / "automations.json")
     page = AutomationsPage(store, [])

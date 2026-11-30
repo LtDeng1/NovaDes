@@ -4,11 +4,11 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.prompt import build_system_prompt
-from cq_editor.agent.skills import SkillCatalog, load_project_instructions
-from cq_editor.agent.tools.registry import build_default_registry
-from cq_editor.agent.tools.skills import LoadSkillTool
+from novades.agent.contracts import ToolContext
+from novades.agent.prompt import build_system_prompt
+from novades.agent.skills import SkillCatalog, load_project_instructions
+from novades.agent.tools.registry import build_default_registry
+from novades.agent.tools.skills import LoadSkillTool
 
 
 def _workspace_skill(root, stem, title, body, description):

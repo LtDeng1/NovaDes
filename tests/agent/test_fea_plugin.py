@@ -7,10 +7,10 @@ from types import SimpleNamespace
 
 from build123d import Box
 
-from cq_editor.agent.fea import analysis
-from cq_editor.plugins import PluginStore
-from cq_editor.widgets import ai_cad_host as host_module
-from cq_editor.widgets.ai_agent_execution import CadToolService
+from novades.agent.fea import analysis
+from novades.plugins import PluginStore
+from novades.widgets import ai_cad_host as host_module
+from novades.widgets.ai_agent_execution import CadToolService
 
 
 def _solver_store(tmp_path, executable):

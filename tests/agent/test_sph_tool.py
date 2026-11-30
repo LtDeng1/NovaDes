@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.contracts import ToolContext, ToolRisk
-from cq_editor.agent.tools.registry import build_default_registry
-from cq_editor.agent.tools.sph import RunSphTool
+from novades.agent.contracts import ToolContext, ToolRisk
+from novades.agent.tools.registry import build_default_registry
+from novades.agent.tools.sph import RunSphTool
 
 
 def _ctx(tmp_path):
@@ -132,7 +132,7 @@ def test_stl_source_bypasses_model_snapshot(tmp_path, monkeypatch):
 
 
 def test_study_uses_stl_detection(tmp_path):
-    from cq_editor.agent.tools.sph_common import study_uses_stl
+    from novades.agent.tools.sph_common import study_uses_stl
 
     root = str(tmp_path)
     assert study_uses_stl({"study": {"stl": "a.stl"}}, root) is True

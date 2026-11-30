@@ -15,8 +15,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from cq_editor.agent.config import AgentConfigStore
-from cq_editor.agent.providers.openai_compat import OpenAICompatibleProvider
+from novades.agent.config import AgentConfigStore
+from novades.agent.providers.openai_compat import OpenAICompatibleProvider
 
 from .agent_eval import run_suite
 from .agent_report import load_replay, write_sample

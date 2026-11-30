@@ -11,17 +11,17 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.events import EventType
-from cq_editor.agent.provider import (
+from novades.agent.events import EventType
+from novades.agent.provider import (
     ProviderDelta,
     ProviderDone,
     ProviderError,
     ProviderToolCalls,
 )
-from cq_editor.agent.contracts import ToolCall, ToolContext
-from cq_editor.agent.retry import NETWORK
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.storage import SessionStore
+from novades.agent.contracts import ToolCall, ToolContext
+from novades.agent.retry import NETWORK
+from novades.agent.session import AgentSession
+from novades.agent.storage import SessionStore
 from retry_support import _Provider, _make_loop
 
 

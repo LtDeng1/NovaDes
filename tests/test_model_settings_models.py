@@ -9,18 +9,18 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QDialog  # noqa: E402
 
-from cq_editor.agent.contracts import (  # noqa: E402
+from novades.agent.contracts import (  # noqa: E402
     DEFAULT_CONTEXT_WINDOW,
     DEFAULT_MAX_TOKENS,
     ProviderConfig,
 )
-from cq_editor.agent.model_catalog import RemoteModel  # noqa: E402
-from cq_editor.agent.model_options import (  # noqa: E402
+from novades.agent.model_catalog import RemoteModel  # noqa: E402
+from novades.agent.model_options import (  # noqa: E402
     INPUT_IMAGE,
     INPUT_TEXT,
     ModelOptions,
 )
-from cq_editor.widgets.model_settings.model_dialog import (  # noqa: E402
+from novades.widgets.model_settings.model_dialog import (  # noqa: E402
     AddModelDialog,
     ModelSettingsDialog,
 )
@@ -133,7 +133,7 @@ def test_add_model_handler_stores_its_options(store, monkeypatch):
             )
 
     monkeypatch.setattr(
-        "cq_editor.widgets.model_settings.editing.AddModelDialog", _Dialog
+        "novades.widgets.model_settings.editing.AddModelDialog", _Dialog
     )
     dialog._add_model()
     profile = dialog.selected_profile()
@@ -163,7 +163,7 @@ def test_edit_button_updates_and_projects_the_active_model(store, monkeypatch):
             )
 
     monkeypatch.setattr(
-        "cq_editor.widgets.model_settings.editing.ModelSettingsDialog", _Dialog
+        "novades.widgets.model_settings.editing.ModelSettingsDialog", _Dialog
     )
     row = dialog.detail.models.rows()[0]
     row.btn_edit.click()

@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import numpy as np
 
-from cq_editor.agent.fea.c3d10 import NETGEN_EDGES
-from cq_editor.agent.fea.faces import FaceTarget
-from cq_editor.agent.fea.netgen_mesh import VolumeMesh
+from novades.agent.fea.c3d10 import NETGEN_EDGES
+from novades.agent.fea.faces import FaceTarget
+from novades.agent.fea.netgen_mesh import VolumeMesh
 
 FACE_CORNERS = {
     0: (0, 2, 1),

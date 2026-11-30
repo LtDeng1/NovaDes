@@ -3,7 +3,7 @@
 
 The file holds every task record plus the last active id, so a restart
 reopens the task and its bound agent session instead of the sample list.
-Writes are atomic, mirroring :class:`~cq_editor.agent.storage.SessionStore`.
+Writes are atomic, mirroring :class:`~novades.agent.storage.SessionStore`.
 """
 
 from __future__ import annotations

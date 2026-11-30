@@ -9,10 +9,10 @@ from __future__ import annotations
 import pytest
 from build123d import Box, Cylinder, Pos, Rot
 
-from cq_editor.agent.acceptance import evaluate_acceptance, parse_criteria
-from cq_editor.agent.drawing.features import extract_holes
-from cq_editor.agent.drawing.hole_ends import classify_through
-from cq_editor.agent.geometry import describe_objects
+from novades.agent.acceptance import evaluate_acceptance, parse_criteria
+from novades.agent.drawing.features import extract_holes
+from novades.agent.drawing.hole_ends import classify_through
+from novades.agent.geometry import describe_objects
 
 
 def _step_plate():
@@ -73,7 +73,7 @@ def test_inclined_through_hole_is_classified_from_its_own_axis():
 
 
 def test_unreliable_ends_report_unknown(monkeypatch):
-    import cq_editor.agent.drawing.features as features
+    import novades.agent.drawing.features as features
 
     monkeypatch.setattr(features, "classify_through", lambda *args: None)
     shape = Box(20, 20, 4) - Cylinder(3, 10)

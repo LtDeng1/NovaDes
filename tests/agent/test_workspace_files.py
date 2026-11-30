@@ -7,10 +7,10 @@ from pathlib import Path
 
 import pytest
 
-from cq_editor.agent import workspace_files
-from cq_editor.agent.contracts import ToolCall, ToolContext
-from cq_editor.agent.tools.registry import build_default_registry
-from cq_editor.agent.workspace_files import (
+from novades.agent import workspace_files
+from novades.agent.contracts import ToolCall, ToolContext
+from novades.agent.tools.registry import build_default_registry
+from novades.agent.workspace_files import (
     StaleFileError,
     file_revision,
     guarded_write_text,

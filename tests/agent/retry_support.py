@@ -9,7 +9,7 @@ from __future__ import annotations
 import json
 import threading
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ProviderConfig,
@@ -19,10 +19,10 @@ from cq_editor.agent.contracts import (
     ToolRisk,
     ToolSpec,
 )
-from cq_editor.agent.events import EventLog, EventSink
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.tools.base import FunctionTool, ToolRegistry
+from novades.agent.events import EventLog, EventSink
+from novades.agent.loop import AgentLoop
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.tools.base import FunctionTool, ToolRegistry
 
 ERROR_PAYLOAD = json.dumps(
     {

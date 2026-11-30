@@ -9,10 +9,10 @@ from pathlib import Path
 
 import pytest
 
-from cq_editor.agent.fea import calculix
-from cq_editor.agent.sph import discovery
-from cq_editor.plugins import PluginStore
-from cq_editor.plugins import solver_import as imp
+from novades.agent.fea import calculix
+from novades.agent.sph import discovery
+from novades.plugins import PluginStore
+from novades.plugins import solver_import as imp
 from solver_import_fixtures import install_other_family
 
 CCX = {"runtime": "wsl", "executable": "ccx-launch", "distro": "Ubuntu"}
@@ -76,7 +76,7 @@ def test_the_form_is_refused_with_a_reason(kind, fields, reason):
 
 def test_a_native_src2_record_would_silently_not_be_a_solver():
     """Why the wizard refuses 「本机」 for src2."""
-    from cq_editor.plugins import PluginRecord
+    from novades.plugins import PluginRecord
 
     record = PluginRecord(plugin_id="x.sph", name="sph", kind="sph_solver",
                           api_version=1, runtime="native", executable="D:/x/sph")
@@ -172,7 +172,7 @@ def test_the_imported_solver_is_the_one_discovery_finds(tmp_path, monkeypatch):
 
 
 def test_calculix_discovery_uses_the_imported_distribution(tmp_path, monkeypatch):
-    from cq_editor.agent.fea import wsl_calculix
+    from novades.agent.fea import wsl_calculix
     import subprocess
 
     seen = []

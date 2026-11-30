@@ -5,19 +5,19 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from cq_editor.agent.artifacts import ArtifactStore, build_artifact_envelope
-from cq_editor.agent.context_tool_digest import compact_tool_content
-from cq_editor.agent.contracts import (
+from novades.agent.artifacts import ArtifactStore, build_artifact_envelope
+from novades.agent.context_tool_digest import compact_tool_content
+from novades.agent.contracts import (
     ToolCall,
     ToolContext,
     ToolResult,
     ToolRisk,
     ToolSpec,
 )
-from cq_editor.agent.retry import RepeatGuard
-from cq_editor.agent.revisions import revision_from_result
-from cq_editor.agent.tools.base import FunctionTool, registry_with
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.retry import RepeatGuard
+from novades.agent.revisions import revision_from_result
+from novades.agent.tools.base import FunctionTool, registry_with
+from novades.agent.tools.registry import build_default_registry
 from tool_contract_support import FakeHost, make_call, make_ctx, text_result
 
 

@@ -1,7 +1,7 @@
 import pytest
 import build123d as bd
 
-from cq_editor.cq_utils import to_compound, is_cq_obj, find_cq_objects, export, make_AIS
+from novades.cq_utils import to_compound, is_cq_obj, find_cq_objects, export, make_AIS
 
 
 def test_to_compound_build123d_shape():

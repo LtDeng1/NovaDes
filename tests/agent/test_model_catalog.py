@@ -5,15 +5,15 @@ from __future__ import annotations
 import pytest
 import requests
 
-from cq_editor.agent.contracts import ProviderConfig
-from cq_editor.agent.model_catalog import (
+from novades.agent.contracts import ProviderConfig
+from novades.agent.model_catalog import (
     RemoteModel,
     fetch_models,
     models_endpoint,
     parse_models,
 )
-from cq_editor.agent.model_options import INPUT_IMAGE, INPUT_TEXT, ModelOptions
-from cq_editor.agent.provider import ProviderError
+from novades.agent.model_options import INPUT_IMAGE, INPUT_TEXT, ModelOptions
+from novades.agent.provider import ProviderError
 
 
 class _Response:

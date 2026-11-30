@@ -13,9 +13,9 @@ pytest.importorskip("PySide6")
 from PySide6.QtCore import QObject, Signal  # noqa: E402
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.agent.events import EventType  # noqa: E402
-from cq_editor.agent.session import AgentSession  # noqa: E402
-from cq_editor.widgets.ai_context_chip import ContextStatsChip  # noqa: E402
+from novades.agent.events import EventType  # noqa: E402
+from novades.agent.session import AgentSession  # noqa: E402
+from novades.widgets.ai_context_chip import ContextStatsChip  # noqa: E402
 
 _APP = None
 
@@ -130,7 +130,7 @@ def test_session_switch_drops_the_old_projection(_qapp):
 def test_measurement_is_bound_to_request_and_model(_qapp):
     from types import SimpleNamespace
 
-    from cq_editor.agent.context_identity import context_model_key
+    from novades.agent.context_identity import context_model_key
 
     session = AgentSession()
     controller = _FakeController(session)

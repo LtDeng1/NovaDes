@@ -2,7 +2,7 @@
 """Log judging: the flag beats the exit code (Fortran error stop exits 0)."""
 from __future__ import annotations
 
-from cq_editor.agent.sph.monitor import (
+from novades.agent.sph.monitor import (
     judge_run,
     judge_validate,
     log_tail,

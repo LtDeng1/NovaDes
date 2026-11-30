@@ -6,7 +6,7 @@ import subprocess
 
 import pytest
 
-from cq_editor.agent.fea import calculix, wsl_calculix
+from novades.agent.fea import calculix, wsl_calculix
 
 CCX = {"runtime": "wsl", "executable": "ccx"}
 

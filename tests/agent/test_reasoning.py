@@ -2,7 +2,7 @@
 """Thinking-level vocabulary shared by the composer, settings and the wire."""
 from __future__ import annotations
 
-from cq_editor.agent.reasoning import (
+from novades.agent.reasoning import (
     EFFORT_MAP,
     LABELS,
     LEVELS,

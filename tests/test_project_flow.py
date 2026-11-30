@@ -12,7 +12,7 @@ pytest.importorskip("PySide6")
 from PySide6.QtCore import Qt  # noqa: E402
 from PySide6.QtWidgets import QApplication, QFileDialog  # noqa: E402
 
-from cq_editor.widgets import ai_panel_menus  # noqa: E402
+from novades.widgets import ai_panel_menus  # noqa: E402
 from task_flow_fakes import make_sidebar, workspace_items  # noqa: E402
 
 _APP = None
@@ -26,7 +26,7 @@ def _qapp():
 
 
 def test_default_project_reaches_the_composer(tmp_path):
-    from cq_editor import main_window_tasks
+    from novades import main_window_tasks
 
     sidebar, window, panel, _store = make_sidebar(tmp_path)
     main_window_tasks.prepare_task_wiring(window)

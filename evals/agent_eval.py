@@ -13,7 +13,7 @@ import time
 from pathlib import Path
 from typing import Any, Callable
 
-from cq_editor.agent.session import AgentSession
+from novades.agent.session import AgentSession
 
 from .agent_host import EvalCadHost
 from .agent_sample_record import attempt_record, failure_feedback

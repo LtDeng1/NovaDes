@@ -10,15 +10,15 @@ from __future__ import annotations
 import copy
 from pathlib import Path
 
-from cq_editor.agent.checkpoints import CheckpointStore
-from cq_editor.agent.contracts import ToolCall, ToolContext
-from cq_editor.agent.provider import (
+from novades.agent.checkpoints import CheckpointStore
+from novades.agent.contracts import ToolCall, ToolContext
+from novades.agent.provider import (
     ProviderDelta,
     ProviderDone,
     ProviderToolCalls,
 )
-from cq_editor.widgets.ai_cad_host_checkpoints import CheckpointMixin
-from cq_editor.widgets.ai_cad_host_editing import EditingMixin
+from novades.widgets.ai_cad_host_checkpoints import CheckpointMixin
+from novades.widgets.ai_cad_host_editing import EditingMixin
 from evals.agent_host import EvalCadHost
 
 

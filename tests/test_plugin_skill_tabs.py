@@ -11,9 +11,9 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication, QLabel  # noqa: E402
 
-from cq_editor.pages import PluginMarketPage  # noqa: E402
-from cq_editor.pages.skill_list_page import SkillListPage  # noqa: E402
-from cq_editor.plugins import PluginStore  # noqa: E402
+from novades.pages import PluginMarketPage  # noqa: E402
+from novades.pages.skill_list_page import SkillListPage  # noqa: E402
+from novades.plugins import PluginStore  # noqa: E402
 
 
 @pytest.fixture(scope="module")

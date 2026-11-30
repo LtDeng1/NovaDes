@@ -5,11 +5,11 @@ from __future__ import annotations
 import threading
 from types import SimpleNamespace
 
-from cq_editor.agent.contracts import AgentConfig, ToolCall, ToolResult
-from cq_editor.agent.runtime import AgentRuntime
-from cq_editor.agent.session import AgentSession
-from cq_editor.widgets import ai_agent_tool_dispatch as dispatch_module
-from cq_editor.widgets.ai_agent_tool_dispatch import ToolDispatchMixin
+from novades.agent.contracts import AgentConfig, ToolCall, ToolResult
+from novades.agent.runtime import AgentRuntime
+from novades.agent.session import AgentSession
+from novades.widgets import ai_agent_tool_dispatch as dispatch_module
+from novades.widgets.ai_agent_tool_dispatch import ToolDispatchMixin
 
 CALL = ToolCall(id="c1", name="probe", arguments={})
 

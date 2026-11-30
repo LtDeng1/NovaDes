@@ -12,8 +12,8 @@ from pathlib import Path
 import pytest
 from build123d import Box, Cylinder
 
-from cq_editor.agent.sph import analyze_sph
-from cq_editor.agent.sph.discovery import find_sph
+from novades.agent.sph import analyze_sph
+from novades.agent.sph.discovery import find_sph
 
 
 def _wsl_ok() -> bool:
@@ -60,9 +60,9 @@ def test_box_fill_runs_end_to_end(tmp_path):
 
 
 def test_geometry_frame_renders_a_3d_cloud(tmp_path):
-    from cq_editor.agent.sph.post import read_frames
-    from cq_editor.agent.sph.viz import frame_cloud
-    from cq_editor.agent.sph.vtk_reader import read_vtk_frame
+    from novades.agent.sph.post import read_frames
+    from novades.agent.sph.viz import frame_cloud
+    from novades.agent.sph.vtk_reader import read_vtk_frame
 
     data = analyze_sph(
         {
@@ -150,8 +150,8 @@ def test_planar_container_runs(tmp_path):
 
 def test_faceted_cylindrical_container_confines_fluid(tmp_path):
     import numpy as np
-    from cq_editor.agent.sph.post import read_frames
-    from cq_editor.agent.sph.vtk_reader import read_vtk_frame
+    from novades.agent.sph.post import read_frames
+    from novades.agent.sph.vtk_reader import read_vtk_frame
 
     cup = Cylinder(radius=50, height=100) - Cylinder(radius=40, height=100).translate((0, 0, 10))
     fluid = Cylinder(radius=35, height=80).translate((0, 0, -5))
@@ -182,8 +182,8 @@ def test_faceted_cylindrical_container_confines_fluid(tmp_path):
 
 @_MPI
 def test_mpi_geometry_deck_runs_free_fluid(tmp_path):
-    from cq_editor.agent.sph.frame_io import read_frame_file, read_frame_index
-    from cq_editor.agent.sph.viz import frame_cloud
+    from novades.agent.sph.frame_io import read_frame_file, read_frame_index
+    from novades.agent.sph.viz import frame_cloud
 
     data = analyze_sph(
         {
@@ -212,8 +212,8 @@ def test_mpi_geometry_deck_runs_free_fluid(tmp_path):
 
 def test_stl_source_runs_end_to_end(tmp_path):
     import build123d as bd
-    from cq_editor.agent.sph.frame_io import read_frame_file, read_frame_index
-    from cq_editor.agent.sph.viz import frame_cloud
+    from novades.agent.sph.frame_io import read_frame_file, read_frame_index
+    from novades.agent.sph.viz import frame_cloud
 
     bd.export_stl(Box(100, 100, 100), str(tmp_path / "box.stl"))
     data = analyze_sph(
@@ -240,7 +240,7 @@ def test_stl_source_runs_end_to_end(tmp_path):
 
 def test_node_set_anchors_particles_under_gravity(tmp_path):
     import numpy as np
-    from cq_editor.agent.sph.frame_io import read_frame_file, read_frame_index
+    from novades.agent.sph.frame_io import read_frame_file, read_frame_index
 
     data = analyze_sph(
         {

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 from __future__ import annotations
 
-from cq_editor.widgets.ai_object_snapshot import (
+from novades.widgets.ai_object_snapshot import (
     collect_shapes,
     get_objects,
     item_name,

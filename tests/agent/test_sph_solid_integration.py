@@ -14,9 +14,9 @@ import numpy as np
 import pytest
 from build123d import Box
 
-from cq_editor.agent.sph import analyze_sph
-from cq_editor.agent.sph.discovery import find_sph
-from cq_editor.agent.sph.frame_io import read_frame_file, read_frame_index
+from novades.agent.sph import analyze_sph
+from novades.agent.sph.discovery import find_sph
+from novades.agent.sph.frame_io import read_frame_file, read_frame_index
 
 
 def _wsl_ok() -> bool:

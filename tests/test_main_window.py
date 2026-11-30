@@ -4,10 +4,10 @@ import pytest
 from PySide6.QtWidgets import QMessageBox
 import shiboken6
 
-from cq_editor.__main__ import MainWindow
+from novades.__main__ import MainWindow
 
 try:
-    from cq_editor.main_window import PRINT_REDIRECTOR
+    from novades.main_window import PRINT_REDIRECTOR
 except ImportError:
     pytest.skip(
         "PRINT_REDIRECTOR was removed from MainWindow",

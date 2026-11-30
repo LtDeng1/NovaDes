@@ -9,9 +9,9 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.agent.config import AgentConfigStore  # noqa: E402
-from cq_editor.agent.profiles import ProviderProfile, seed_profiles  # noqa: E402
-from cq_editor.widgets.ai_agent_settings import AgentSettingsDialog  # noqa: E402
+from novades.agent.config import AgentConfigStore  # noqa: E402
+from novades.agent.profiles import ProviderProfile, seed_profiles  # noqa: E402
+from novades.widgets.ai_agent_settings import AgentSettingsDialog  # noqa: E402
 
 _APP = None
 

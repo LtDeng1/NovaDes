@@ -4,21 +4,21 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.config import AgentConfigStore
-from cq_editor.agent.context_budget import effective_budget_chars
-from cq_editor.agent.contracts import (
+from novades.agent.config import AgentConfigStore
+from novades.agent.context_budget import effective_budget_chars
+from novades.agent.contracts import (
     AgentConfig,
     DEFAULT_CONTEXT_WINDOW,
     DEFAULT_MAX_TOKENS,
     ProviderConfig,
 )
-from cq_editor.agent.model_options import (
+from novades.agent.model_options import (
     INPUT_IMAGE,
     INPUT_TEXT,
     ModelOptions,
     normalize_input_types,
 )
-from cq_editor.agent.profiles import (
+from novades.agent.profiles import (
     ProviderProfile,
     activate_model,
     apply_active,

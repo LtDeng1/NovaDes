@@ -4,19 +4,19 @@ from __future__ import annotations
 
 import threading
 
-from cq_editor.agent.contracts import AgentConfig, ApprovalMode, ProviderConfig, ToolCall
-from cq_editor.agent.events import EventLog, EventSink, EventType
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.plan import PlanStep
-from cq_editor.agent.provider import (
+from novades.agent.contracts import AgentConfig, ApprovalMode, ProviderConfig, ToolCall
+from novades.agent.events import EventLog, EventSink, EventType
+from novades.agent.loop import AgentLoop
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.plan import PlanStep
+from novades.agent.provider import (
     ProviderDelta,
     ProviderDone,
     ProviderReasoningDelta,
     ProviderToolCalls,
 )
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.run_budget import REASON_OUTPUT_LENGTH, REASON_TOKENS
+from novades.agent.session import AgentSession
+from novades.agent.run_budget import REASON_OUTPUT_LENGTH, REASON_TOKENS
 
 from loop_support import CODE, make_loop
 

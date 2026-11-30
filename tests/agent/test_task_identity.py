@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.prompt_queue import PromptQueue, QueueItem
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.task_identity import TaskIdentity, submission_identity
+from novades.agent.prompt_queue import PromptQueue, QueueItem
+from novades.agent.session import AgentSession
+from novades.agent.task_identity import TaskIdentity, submission_identity
 from task_identity_support import CheckpointHost, SubmitHost
 
 

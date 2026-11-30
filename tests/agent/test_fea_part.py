@@ -7,9 +7,9 @@ from types import SimpleNamespace
 
 from build123d import Box
 
-from cq_editor.agent.fea import analysis, analysis_part
-from cq_editor.agent.fea.netgen_mesh import netgen_available
-from cq_editor.agent.tools.fea import RunFeaTool
+from novades.agent.fea import analysis, analysis_part
+from novades.agent.fea.netgen_mesh import netgen_available
+from novades.agent.tools.fea import RunFeaTool
 
 import pytest
 

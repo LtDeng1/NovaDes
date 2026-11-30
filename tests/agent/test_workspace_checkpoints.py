@@ -4,11 +4,11 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.checkpoints import CheckpointStore
-from cq_editor.agent.contracts import ToolCall, ToolContext
-from cq_editor.agent.tools.registry import build_default_registry
-from cq_editor.widgets.ai_cad_host_checkpoints import CheckpointMixin
-from cq_editor.widgets.ai_cad_host_editing import EditingMixin
+from novades.agent.checkpoints import CheckpointStore
+from novades.agent.contracts import ToolCall, ToolContext
+from novades.agent.tools.registry import build_default_registry
+from novades.widgets.ai_cad_host_checkpoints import CheckpointMixin
+from novades.widgets.ai_cad_host_editing import EditingMixin
 
 MAIN = "from build123d import *\nshow_object(Box(1, 1, 1))\n"
 MAIN_NEW = "from build123d import *\nshow_object(Box(2, 2, 2))\n"

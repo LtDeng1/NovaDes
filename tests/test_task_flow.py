@@ -12,9 +12,9 @@ pytest.importorskip("PySide6")
 from PySide6.QtCore import Qt  # noqa: E402
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.projects import ProjectStore  # noqa: E402
-from cq_editor.tasks import TaskStore, title_from_prompt  # noqa: E402
-from cq_editor.widgets.task_sidebar import TaskSidebar  # noqa: E402
+from novades.projects import ProjectStore  # noqa: E402
+from novades.tasks import TaskStore, title_from_prompt  # noqa: E402
+from novades.widgets.task_sidebar import TaskSidebar  # noqa: E402
 from task_flow_fakes import (
     FakeController,
     make_sidebar,
@@ -197,7 +197,7 @@ def test_stale_running_status_settles_on_load(tmp_path):
 def test_blank_workspace_clears_the_startup_sample(tmp_path):
     from types import SimpleNamespace
 
-    from cq_editor import main_window_tasks
+    from novades import main_window_tasks
 
     class _Editor:
         def __init__(self):
@@ -269,7 +269,7 @@ def test_new_task_action_follows_busy_state():
 
     from PySide6.QtGui import QAction
 
-    from cq_editor import main_window_tasks
+    from novades import main_window_tasks
 
     controller = FakeController()
     panel = SimpleNamespace(presenter=SimpleNamespace(controller=controller))

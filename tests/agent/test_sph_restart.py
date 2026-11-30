@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.deck import generate_dam_deck, parse_dam_study, write_case_dir
-from cq_editor.agent.sph.restart import (
+from novades.agent.sph.common import SphError
+from novades.agent.sph.deck import generate_dam_deck, parse_dam_study, write_case_dir
+from novades.agent.sph.restart import (
     apply_restart,
     enable_checkpoints,
     last_checkpoint,

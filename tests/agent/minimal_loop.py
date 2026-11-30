@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import threading
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ProviderConfig,
@@ -12,15 +12,15 @@ from cq_editor.agent.contracts import (
     ToolResult,
     ToolSpec,
 )
-from cq_editor.agent.events import EventLog, EventSink
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.provider import (
+from novades.agent.events import EventLog, EventSink
+from novades.agent.loop import AgentLoop
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.provider import (
     ProviderDelta,
     ProviderDone,
     ProviderToolCalls,
 )
-from cq_editor.agent.session import AgentSession
+from novades.agent.session import AgentSession
 
 
 class ScriptedProvider:

@@ -3,7 +3,7 @@
 
 The agent core is deliberately Qt-free.  It can be unit tested with a fake
 provider, fake tools and a fake CAD host.  UI integration lives in
-``cq_editor/widgets/ai_*.py`` and implements :class:`CadHost`.
+``novades/widgets/ai_*.py`` and implements :class:`CadHost`.
 
 Message shapes live in :mod:`messages`, the CAD boundary in :mod:`hosts`,
 tool declarations in :mod:`tool_contracts`; all are re-exported here so

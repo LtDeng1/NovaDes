@@ -2,12 +2,12 @@
 
 状态：Linux（bwrap）、macOS（sandbox-exec）和 Windows 源码运行版（可选 WSL 2
 bubblewrap）已接入。Windows 原生路径使用 Job Object 进程收敛。实现见
-`cq_editor/agent/sandbox.py`、`sandbox_linux.py`、`sandbox_macos.py`、
+`novades/agent/sandbox.py`、`sandbox_linux.py`、`sandbox_macos.py`、
 `sandbox_windows.py`、`sandbox_wsl.py` 和 `cad_process.py`。
 
 ## 1. 背景与现状
 
-当前 `cq_editor/agent/cad_process.py` 为每次脚本执行做了这些事：
+当前 `novades/agent/cad_process.py` 为每次脚本执行做了这些事：
 
 - 启动独立子进程，主进程只轮询取消标志和超时；
 - 清洗环境变量，不把 provider 凭据和任意应用配置传给脚本；
@@ -89,7 +89,7 @@ bwrap
   --proc /proc
   --dev /dev
   --chdir <project-root>
-  -- <python> -m cq_editor.agent.cad_worker <args...>
+  -- <python> -m novades.agent.cad_worker <args...>
 ```
 
 要点：
@@ -161,7 +161,7 @@ WSL 2 后端使用发行版内的 `/usr/bin/bwrap` 和 Linux CAD Python。它创
 
 ## 5. 接入点（已实现）
 
-`cq_editor/agent/sandbox.py` 只负责“决策和构造命令”，不直接启动进程：
+`novades/agent/sandbox.py` 只负责“决策和构造命令”，不直接启动进程：
 
 ```python
 plan = sandbox.plan(

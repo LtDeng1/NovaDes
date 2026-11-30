@@ -2,7 +2,7 @@
 """Priority-based system-prompt fitting (readagent1.md item 3)."""
 from __future__ import annotations
 
-from cq_editor.agent.prompt import (
+from novades.agent.prompt import (
     build_system_prompt,
     build_system_prompt_with_fit,
 )

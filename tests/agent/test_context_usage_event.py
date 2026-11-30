@@ -2,9 +2,9 @@
 """Every provider request reports the projection it is about to send."""
 from __future__ import annotations
 
-from cq_editor.agent.contracts import ToolCall
-from cq_editor.agent.events import EventType
-from cq_editor.agent.provider import (
+from novades.agent.contracts import ToolCall
+from novades.agent.events import EventType
+from novades.agent.provider import (
     ProviderDelta,
     ProviderDone,
     ProviderToolCalls,

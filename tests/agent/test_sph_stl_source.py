@@ -5,9 +5,9 @@ from __future__ import annotations
 import build123d as bd
 import pytest
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.particles import fill_shape
-from cq_editor.agent.sph.stl_source import load_stl_solid
+from novades.agent.sph.common import SphError
+from novades.agent.sph.particles import fill_shape
+from novades.agent.sph.stl_source import load_stl_solid
 
 
 def _box_stl(tmp_path, name="box.stl"):

@@ -13,19 +13,19 @@ import hashlib
 import json
 import threading
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ProviderConfig,
     ToolCall,
     ToolResult,
 )
-from cq_editor.agent.events import EventLog, EventSink, EventType
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.plan import PlanStep
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.events import EventLog, EventSink, EventType
+from novades.agent.loop import AgentLoop
+from novades.agent.plan import PlanStep
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.session import AgentSession
+from novades.agent.tools.registry import build_default_registry
 from evals.agent_host import EvalCadHost
 from fault_support import ScriptedProvider, done
 

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.widgets.ai_chat_tool_row import _pretty
+from novades.widgets.ai_chat_tool_row import _pretty
 
 
 def test_display_rounds_float_noise_without_touching_integers():

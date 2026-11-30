@@ -11,10 +11,10 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication, QFrame, QLabel  # noqa: E402
 
-from cq_editor.widgets.ai_agent_presenter import AgentPresenter  # noqa: E402
-from cq_editor.widgets.ai_assistant_panel import AIAssistantPanel  # noqa: E402
-from cq_editor.widgets.ai_chat_view import ChatView  # noqa: E402
-from cq_editor.widgets.ai_input_card import AIInputCard  # noqa: E402
+from novades.widgets.ai_agent_presenter import AgentPresenter  # noqa: E402
+from novades.widgets.ai_assistant_panel import AIAssistantPanel  # noqa: E402
+from novades.widgets.ai_chat_view import ChatView  # noqa: E402
+from novades.widgets.ai_input_card import AIInputCard  # noqa: E402
 
 _APP = None
 
@@ -106,7 +106,7 @@ def test_notice_and_clear(_qapp):
 def test_task_chat_reset_discards_timeline_draft_and_late_events(_qapp, tmp_path, monkeypatch):
     from PySide6.QtWidgets import QWidget
 
-    from cq_editor.agent.events import AgentEvent, EventType
+    from novades.agent.events import AgentEvent, EventType
 
     monkeypatch.setenv("NOVADES_AGENT_HOME", str(tmp_path / "agent"))
     window = QWidget()
@@ -160,7 +160,7 @@ def test_model_settings_can_be_saved_during_a_run(_qapp, monkeypatch):
     from types import SimpleNamespace
     from PySide6.QtWidgets import QDialog
 
-    from cq_editor.widgets import ai_agent_presenter
+    from novades.widgets import ai_agent_presenter
 
     class Controller:
         busy = True

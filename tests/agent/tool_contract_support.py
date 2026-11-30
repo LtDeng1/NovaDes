@@ -2,7 +2,7 @@
 """Shared fakes for the unified tool-contract tests."""
 from __future__ import annotations
 
-from cq_editor.agent.contracts import ToolCall, ToolContext, ToolResult
+from novades.agent.contracts import ToolCall, ToolContext, ToolResult
 
 
 class FakeHost:

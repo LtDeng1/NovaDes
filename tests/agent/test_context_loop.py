@@ -5,25 +5,25 @@ from __future__ import annotations
 import copy
 import threading
 
-from cq_editor.agent.context_compact import message_cost
-from cq_editor.agent.contracts import (
+from novades.agent.context_compact import message_cost
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ProviderConfig,
     ToolCall,
     ToolContext,
 )
-from cq_editor.agent.events import EventLog, EventSink, EventType
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.provider import (
+from novades.agent.events import EventLog, EventSink, EventType
+from novades.agent.loop import AgentLoop
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.provider import (
     ProviderDelta,
     ProviderDone,
     ProviderError,
     ProviderToolCalls,
 )
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.session import AgentSession
+from novades.agent.tools.registry import build_default_registry
 
 
 class _Host:

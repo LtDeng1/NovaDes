@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 from build123d import Box
 
-from cq_editor.agent.fea.c3d10 import (
+from novades.agent.fea.c3d10 import (
     C3D10_EDGES,
     C3D10_POINTS,
     NETGEN_EDGES,
@@ -14,9 +14,9 @@ from cq_editor.agent.fea.c3d10 import (
     jacobians,
     straighten_inverted,
 )
-from cq_editor.agent.fea.faces import FaceTable
-from cq_editor.agent.fea import netgen_mesh
-from cq_editor.agent.fea.netgen_mesh import (
+from novades.agent.fea.faces import FaceTable
+from novades.agent.fea import netgen_mesh
+from novades.agent.fea.netgen_mesh import (
     MeshError,
     mesh_part,
     netgen_available,

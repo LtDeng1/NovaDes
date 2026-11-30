@@ -8,14 +8,14 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
 import pytest
 
-from cq_editor.agent.delivery_status import (
+from novades.agent.delivery_status import (
     acceptance_rows,
     build_delivery_status,
     delivery_tooltip,
     display_value,
 )
-from cq_editor.agent.model_status import build_model_status
-from cq_editor.agent.model_version import version_info
+from novades.agent.model_status import build_model_status
+from novades.agent.model_version import version_info
 
 VERSION = version_info("model-a", "model-a", 2, 1.0)
 
@@ -165,10 +165,10 @@ from PySide6.QtCore import Qt  # noqa: E402
 from PySide6.QtTest import QTest  # noqa: E402
 from PySide6.QtWidgets import QApplication, QTableWidget  # noqa: E402
 
-from cq_editor.widgets.model_delivery_dialog import (  # noqa: E402
+from novades.widgets.model_delivery_dialog import (  # noqa: E402
     DeliveryStatusDialog,
 )
-from cq_editor.widgets.model_status_badge import DeliveryStatusBadge  # noqa: E402
+from novades.widgets.model_status_badge import DeliveryStatusBadge  # noqa: E402
 
 _APP = None
 
@@ -194,7 +194,7 @@ def test_badge_shows_the_delivery_label_and_tone():
 def test_clicking_the_badge_emits_and_opens_the_detail(monkeypatch):
     opened = {}
     monkeypatch.setattr(
-        "cq_editor.widgets.model_delivery_dialog.show_delivery_dialog",
+        "novades.widgets.model_delivery_dialog.show_delivery_dialog",
         lambda parent, status: opened.update(status=status),
     )
     badge = DeliveryStatusBadge()

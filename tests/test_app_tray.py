@@ -9,7 +9,7 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication, QWidget  # noqa: E402
 
-from cq_editor.app_tray import bring_forward, install_tray  # noqa: E402
+from novades.app_tray import bring_forward, install_tray  # noqa: E402
 
 
 class _Window(QWidget):

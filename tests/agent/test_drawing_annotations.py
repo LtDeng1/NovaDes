@@ -5,7 +5,7 @@ from __future__ import annotations
 import pytest
 from build123d import Box, Cylinder, Pos
 
-from cq_editor.agent.drawing import (
+from novades.agent.drawing import (
     extract_holes,
     group_holes,
     hatch_segments,
@@ -99,7 +99,7 @@ def test_section_view_hatching_and_label(tmp_path):
 
 
 def test_section_cut_supports_top_and_right(tmp_path):
-    from cq_editor.agent.drawing import build_section_cut, parse_sections
+    from novades.agent.drawing import build_section_cut, parse_sections
 
     top = build_section_cut(
         [_plate()], parse_sections([{"view": "top", "offset": 0}])[0]
@@ -182,7 +182,7 @@ def test_gdt_frame_datum_and_chinese_text(tmp_path):
 
 
 def test_invalid_section_and_gdt_are_rejected(tmp_path):
-    from cq_editor.agent.drawing import DrawingError
+    from novades.agent.drawing import DrawingError
 
     with pytest.raises(DrawingError):
         render_drawing_pdf(

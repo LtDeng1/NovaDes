@@ -4,14 +4,14 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.context_budget import ContextBudgetError, project_request
-from cq_editor.agent.context_limits import (
+from novades.agent.context_budget import ContextBudgetError, project_request
+from novades.agent.context_limits import (
     BudgetSplit,
     MIN_MESSAGE_BUDGET,
     split_budget,
 )
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.session import AgentSession
+from novades.agent.tools.registry import build_default_registry
 
 
 def test_a_declared_window_keeps_the_requested_output_cap():

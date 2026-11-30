@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.contracts import ToolCall
-from cq_editor.agent.trace import (
+from novades.agent.contracts import ToolCall
+from novades.agent.trace import (
     RunTrace,
     SUBPROCESS_TOOLS,
     span,

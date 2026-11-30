@@ -13,13 +13,13 @@ from build123d import Box  # noqa: E402
 from PySide6.QtCore import QObject, Signal  # noqa: E402
 from PySide6.QtWidgets import QApplication, QMainWindow, QStackedWidget  # noqa: E402
 
-from cq_editor import main_window_tasks  # noqa: E402
-from cq_editor.automations import AutomationStore  # noqa: E402
-from cq_editor.pages.host import PAGE_PLUGINS, PageHost  # noqa: E402
-from cq_editor.plugins import PluginStore  # noqa: E402
-from cq_editor.robot_simulation.urdf import parse_urdf, pose  # noqa: E402
-from cq_editor.robot_simulation.viewport import _mesh_path, _mesh_shape  # noqa: E402
-from cq_editor.widgets.object_tree import ObjectTree  # noqa: E402
+from novades import main_window_tasks  # noqa: E402
+from novades.automations import AutomationStore  # noqa: E402
+from novades.pages.host import PAGE_PLUGINS, PageHost  # noqa: E402
+from novades.plugins import PluginStore  # noqa: E402
+from novades.robot_simulation.urdf import parse_urdf, pose  # noqa: E402
+from novades.robot_simulation.viewport import _mesh_path, _mesh_shape  # noqa: E402
+from novades.widgets.object_tree import ObjectTree  # noqa: E402
 
 
 class _Sidebar(QObject):

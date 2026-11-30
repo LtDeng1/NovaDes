@@ -4,7 +4,7 @@
 Presets are ZCode's fixed providers: a label, a sample endpoint and a brand
 glyph.  The model ids are examples only — model names change often, so the
 settings page always lets the user edit the list.  Nothing here holds state;
-:mod:`cq_editor.agent.profiles` builds the user's catalogue from these rows.
+:mod:`novades.agent.profiles` builds the user's catalogue from these rows.
 """
 from __future__ import annotations
 

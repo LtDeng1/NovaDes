@@ -5,22 +5,22 @@ from __future__ import annotations
 import json
 import time
 
-from cq_editor.agent.contracts import AgentConfig, ProviderConfig, ToolCall
-from cq_editor.agent.events import EventLog, EventSink
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.plan import PlanStep
-from cq_editor.agent.policy import ApprovalMode, ApprovalPolicy
-from cq_editor.agent.provider import ProviderDelta, ProviderDone
-from cq_editor.agent.runtime import AgentRuntime
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.storage import (
+from novades.agent.contracts import AgentConfig, ProviderConfig, ToolCall
+from novades.agent.events import EventLog, EventSink
+from novades.agent.loop import AgentLoop
+from novades.agent.plan import PlanStep
+from novades.agent.policy import ApprovalMode, ApprovalPolicy
+from novades.agent.provider import ProviderDelta, ProviderDone
+from novades.agent.runtime import AgentRuntime
+from novades.agent.session import AgentSession
+from novades.agent.storage import (
     SessionStore,
     document_key,
     same_document,
     workspace_key,
 )
-from cq_editor.agent.tools.base import ToolRegistry
-from cq_editor.widgets.ai_cad_host_editing import EditingMixin
+from novades.agent.tools.base import ToolRegistry
+from novades.widgets.ai_cad_host_editing import EditingMixin
 
 
 class _Editor:

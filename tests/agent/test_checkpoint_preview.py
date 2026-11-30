@@ -9,12 +9,12 @@ from __future__ import annotations
 
 import threading
 
-from cq_editor.agent.checkpoints import CheckpointStore
-from cq_editor.agent.revisions import code_revision
-from cq_editor.widgets.ai_cad_host_checkpoints import CheckpointMixin
-from cq_editor.widgets.ai_cad_host_editing import EditingMixin
-from cq_editor.widgets.ai_cad_host_run import RunMixin
-from cq_editor.widgets.ai_cad_host_versions import ModelVersionMixin
+from novades.agent.checkpoints import CheckpointStore
+from novades.agent.revisions import code_revision
+from novades.widgets.ai_cad_host_checkpoints import CheckpointMixin
+from novades.widgets.ai_cad_host_editing import EditingMixin
+from novades.widgets.ai_cad_host_run import RunMixin
+from novades.widgets.ai_cad_host_versions import ModelVersionMixin
 
 MAIN = "from build123d import *\nshow_object(Box(1, 1, 1))\n"
 MAIN_NEW = "from build123d import *\nshow_object(Box(2, 2, 2))\n"

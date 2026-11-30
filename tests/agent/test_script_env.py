@@ -2,7 +2,7 @@
 """Tests for shared CAD script namespace injection (Debugger & cad_worker)."""
 from types import ModuleType
 
-from cq_editor.agent.script_env import RANDOM_SEED, inject_cad_namespace, rand_color
+from novades.agent.script_env import RANDOM_SEED, inject_cad_namespace, rand_color
 
 
 def test_rand_color_formats():

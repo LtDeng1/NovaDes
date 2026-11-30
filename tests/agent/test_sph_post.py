@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.sph.post import build_summary, read_energy, read_frames
+from novades.agent.sph.post import build_summary, read_energy, read_frames
 
 FRAMES = (
     "# schema=1\n"

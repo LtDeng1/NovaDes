@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Script execution half of :class:`NovadesCadHost`.
 
-The script runs in a child process (:mod:`cq_editor.agent.cad_process`); the Qt
+The script runs in a child process (:mod:`novades.agent.cad_process`); the Qt
 thread only imports the resulting BREP shapes and updates the viewport.  While
 waiting, Qt events are pumped so the Stop button remains responsive.
 """

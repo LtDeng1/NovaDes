@@ -60,7 +60,7 @@ def main(request_path: str, response_path: str) -> int:
         timer.daemon = True
         timer.start()
         items, load_errors = _load_items(request.get("objects") or [])
-        from cq_editor.agent.exact_report import check_objects
+        from novades.agent.exact_report import check_objects
 
         checks = request.get("checks") or ["sound", "topology"]
         response = check_objects(items, checks)

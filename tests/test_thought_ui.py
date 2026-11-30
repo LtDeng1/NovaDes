@@ -12,11 +12,11 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.agent.reasoning import LEVELS  # noqa: E402
-from cq_editor.widgets.ai_effort_section import EffortSection  # noqa: E402
-from cq_editor.widgets.ai_thought_chip import ThoughtChip  # noqa: E402
-from cq_editor.widgets.ai_thought_popup import ThoughtPopup  # noqa: E402
-from cq_editor.widgets.model_settings.reasoning_levels import (  # noqa: E402
+from novades.agent.reasoning import LEVELS  # noqa: E402
+from novades.widgets.ai_effort_section import EffortSection  # noqa: E402
+from novades.widgets.ai_thought_chip import ThoughtChip  # noqa: E402
+from novades.widgets.ai_thought_popup import ThoughtPopup  # noqa: E402
+from novades.widgets.model_settings.reasoning_levels import (  # noqa: E402
     ReasoningLevelEditor,
 )
 
@@ -58,7 +58,7 @@ def test_chip_is_hidden_without_levels_and_inert_with_one():
 
 
 def test_chip_cycles_through_next_level():
-    from cq_editor.agent.reasoning import next_level
+    from novades.agent.reasoning import next_level
 
     chip = ThoughtChip()
     chip.set_levels(LEVELS, "max")
@@ -93,7 +93,7 @@ def test_effort_section_hides_itself_without_levels():
 
 
 def test_slider_fill_tracks_the_level_and_caps_at_max():
-    from cq_editor.widgets.ai_thought_slider import ThoughtSlider
+    from novades.widgets.ai_thought_slider import ThoughtSlider
 
     slider = ThoughtSlider()
     slider.set_levels(LEVELS, "off")
@@ -107,7 +107,7 @@ def test_slider_fill_tracks_the_level_and_caps_at_max():
 
 
 def test_slider_fill_is_blue_below_max_and_gradient_at_max():
-    from cq_editor.widgets.ai_thought_slider import ThoughtSlider
+    from novades.widgets.ai_thought_slider import ThoughtSlider
 
     slider = ThoughtSlider()
     slider.resize(220, 32)
@@ -131,7 +131,7 @@ def test_max_effects_animate_and_paint():
     from PySide6.QtCore import QRectF, Qt
     from PySide6.QtGui import QPainter, QPixmap
 
-    from cq_editor.widgets.ai_thought_fx import FillAnimator, ThoughtEffects
+    from novades.widgets.ai_thought_fx import FillAnimator, ThoughtEffects
 
     frames = []
     animator = FillAnimator(None, frames.append)
@@ -251,7 +251,7 @@ def test_editor_commit_pending_applies_an_open_edit():
 
 
 def test_cycle_command_steps_the_chip_and_calls_the_presenter():
-    from cq_editor.widgets.ai_panel_commands import PanelCommandsMixin
+    from novades.widgets.ai_panel_commands import PanelCommandsMixin
 
     class _Card:
         def __init__(self):

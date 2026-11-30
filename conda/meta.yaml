@@ -10,10 +10,10 @@ build:
   noarch: python
   script: python setup.py install --single-version-externally-managed --record=record.txt
   entry_points:
-    - novades = cq_editor.__main__:main
-    - NovaDes = cq_editor.__main__:main
-    - cq-editor = cq_editor.__main__:main
-    - CQ-editor = cq_editor.__main__:main
+    - novades = novades.__main__:main
+    - NovaDes = novades.__main__:main
+    - cq-editor = novades.__main__:main
+    - CQ-editor = novades.__main__:main
 requirements:
   build:
     - python >=3.10
@@ -33,7 +33,7 @@ requirements:
     - qtconsole >=5.5.1,<5.7.0
 test:
   imports:
-    - cq_editor
+    - novades
 
 about:
 summary: GUI for CadQuery 2

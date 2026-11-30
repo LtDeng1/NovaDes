@@ -9,14 +9,14 @@ from __future__ import annotations
 import json
 from types import SimpleNamespace
 
-from cq_editor.agent.acceptance import (
+from novades.agent.acceptance import (
     evaluate_acceptance,
     parse_criteria,
     summarize_acceptance,
 )
-from cq_editor.agent.contracts import ToolCall, ToolContext
-from cq_editor.agent.tools.acceptance import CheckAcceptanceTool
-from cq_editor.agent.tools.base import ToolRegistry
+from novades.agent.contracts import ToolCall, ToolContext
+from novades.agent.tools.acceptance import CheckAcceptanceTool
+from novades.agent.tools.base import ToolRegistry
 
 REPORT = {
     "objects": [
@@ -251,7 +251,7 @@ class _ChatLog:
 
 
 def test_presenter_mirrors_the_task_summary_into_the_chat():
-    from cq_editor.widgets.ai_presenter_events import PresenterEventMixin
+    from novades.widgets.ai_presenter_events import PresenterEventMixin
 
     mixin = PresenterEventMixin.__new__(PresenterEventMixin)
     mixin.panel = SimpleNamespace(chat_view=_ChatLog())

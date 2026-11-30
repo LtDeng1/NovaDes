@@ -112,7 +112,7 @@ class PlanPanel(QFrame):
     # Data
     # ------------------------------------------------------------------
     def set_plan(self, steps, running=False):
-        """``steps`` are ``PlanStep`` objects from ``cq_editor.agent.plan``."""
+        """``steps`` are ``PlanStep`` objects from ``novades.agent.plan``."""
         self._steps = list(steps or [])
         self._running = bool(running)
         self._sync()

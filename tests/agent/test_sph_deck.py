@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.deck import (
+from novades.agent.sph.common import SphError
+from novades.agent.sph.deck import (
     DamStudy,
     generate_dam_deck,
     parse_dam_study,

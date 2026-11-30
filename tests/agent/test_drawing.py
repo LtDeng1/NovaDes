@@ -8,16 +8,16 @@ from types import SimpleNamespace
 import pytest
 from build123d import Box, Cylinder
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.drawing import (
+from novades.agent.contracts import ToolContext
+from novades.agent.drawing import (
     DrawingError,
     export_prepared_drawing,
     project_drawing,
     project_view,
     render_drawing_pdf,
 )
-from cq_editor.agent.tools.drawing import ExportDrawingTool
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.tools.drawing import ExportDrawingTool
+from novades.agent.tools.registry import build_default_registry
 
 pypdf = pytest.importorskip("pypdf")
 
@@ -102,7 +102,7 @@ def test_paper_scale_subset_and_hidden_lines(tmp_path):
 
 
 def test_bundled_font_and_license_are_present():
-    from cq_editor.agent.drawing.fonts import font_path
+    from novades.agent.drawing.fonts import font_path
 
     path = font_path()
     assert path is not None and path.is_file()

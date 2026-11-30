@@ -5,15 +5,15 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
-from cq_editor.agent.fea.c3d10 import c3d10_elements
-from cq_editor.agent.fea.datfile import read_dat_text
-from cq_editor.agent.fea.deck import SurfaceBlock, Tie, write_deck
-from cq_editor.agent.fea.loads import nodal_forces
-from cq_editor.agent.fea.materials import material_from_spec
-from cq_editor.agent.fea.post import build_outcome
-from cq_editor.agent.fea.post_checks import face_ids
-from cq_editor.agent.fea.study import Fixture, Load
-from cq_editor.agent.fea.supports import supports_of
+from novades.agent.fea.c3d10 import c3d10_elements
+from novades.agent.fea.datfile import read_dat_text
+from novades.agent.fea.deck import SurfaceBlock, Tie, write_deck
+from novades.agent.fea.loads import nodal_forces
+from novades.agent.fea.materials import material_from_spec
+from novades.agent.fea.post import build_outcome
+from novades.agent.fea.post_checks import face_ids
+from novades.agent.fea.study import Fixture, Load
+from novades.agent.fea.supports import supports_of
 from fea_support import TinyFaces, face_ref, synthetic_dat, tet_mesh
 
 

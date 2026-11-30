@@ -3,10 +3,10 @@ from __future__ import annotations
 
 import time
 
-from cq_editor.agent.contracts import ChatMessage, Role, ToolCall, ToolResult
-from cq_editor.agent.events import EventType
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.storage import SessionStore
+from novades.agent.contracts import ChatMessage, Role, ToolCall, ToolResult
+from novades.agent.events import EventType
+from novades.agent.session import AgentSession
+from novades.agent.storage import SessionStore
 
 
 def test_title_comes_from_first_prompt():

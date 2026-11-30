@@ -2,8 +2,8 @@
 """Instruction scope, hash and change notification (readagent item 7)."""
 from __future__ import annotations
 
-from cq_editor.agent.events import EventType
-from cq_editor.agent.instructions import (
+from novades.agent.events import EventType
+from novades.agent.instructions import (
     SCOPE_PROJECT,
     SCOPE_USER,
     apply_instruction_snapshot,
@@ -12,8 +12,8 @@ from cq_editor.agent.instructions import (
     load_project_instructions,
     load_user_instructions,
 )
-from cq_editor.agent.prompt import build_system_prompt
-from cq_editor.agent.session import AgentSession
+from novades.agent.prompt import build_system_prompt
+from novades.agent.session import AgentSession
 
 from minimal_loop import make_loop, text_script
 

@@ -7,24 +7,24 @@ import time
 
 import pytest
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     AgentConfig,
     ApprovalMode,
     ProviderConfig,
     ToolCall,
     ToolResult,
 )
-from cq_editor.agent.events import EventType
-from cq_editor.agent.plan import (
+from novades.agent.events import EventType
+from novades.agent.plan import (
     PLAN_TOOL_NAME,
     format_plan_text,
     parse_plan_steps,
 )
-from cq_editor.agent.prompt_queue import PromptQueue
-from cq_editor.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
-from cq_editor.agent.runtime import AgentRuntime
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.storage import SessionStore
+from novades.agent.prompt_queue import PromptQueue
+from novades.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
+from novades.agent.runtime import AgentRuntime
+from novades.agent.session import AgentSession
+from novades.agent.storage import SessionStore
 
 TERMINAL = (EventType.RUN_COMPLETED, EventType.RUN_FAILED, EventType.RUN_CANCELLED)
 

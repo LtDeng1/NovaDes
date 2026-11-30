@@ -4,21 +4,21 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.context_compact import (
+from novades.agent.context_compact import (
     CLEARED_TOOL_RESULT,
     microcompact_tool_history,
 )
 import pytest
 
-from cq_editor.agent.context_budget import (
+from novades.agent.context_budget import (
     ContextBudgetError,
     project_request,
     split_budget,
 )
-from cq_editor.agent.contracts import ToolCall, ToolResult
-from cq_editor.agent.plan import PlanStep
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.contracts import ToolCall, ToolResult
+from novades.agent.plan import PlanStep
+from novades.agent.session import AgentSession
+from novades.agent.tools.registry import build_default_registry
 
 
 def _body(session):

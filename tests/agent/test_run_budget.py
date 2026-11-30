@@ -2,9 +2,9 @@
 """Long-task budgets: pause, snapshot, resume (readagent item 7)."""
 from __future__ import annotations
 
-from cq_editor.agent.events import EventType
-from cq_editor.agent.plan import PlanStep
-from cq_editor.agent.run_budget import (
+from novades.agent.events import EventType
+from novades.agent.plan import PlanStep
+from novades.agent.run_budget import (
     REASON_STEPS,
     REASON_TIME,
     REASON_TOKENS,

@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import copy
 
-from cq_editor.agent.context_budget import project_request
-from cq_editor.agent.contracts import ToolResult
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tool_images import (
+from novades.agent.context_budget import project_request
+from novades.agent.contracts import ToolResult
+from novades.agent.session import AgentSession
+from novades.agent.tool_images import (
     MAX_TOOL_IMAGES,
     TOOL_IMAGE_NOTE,
     publish_tool_images,

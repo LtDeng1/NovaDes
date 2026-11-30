@@ -21,11 +21,11 @@ from PySide6.QtWidgets import (
 )
 from PySide6.QtGui import QMouseEvent, QPalette
 
-from cq_editor.__main__ import MainWindow
-from cq_editor.main_window import DockSeparatorStyle
-from cq_editor.widgets.editor import Editor
-from cq_editor.cq_utils import export, get_occ_color
-from cq_editor.display import DisplayMode, GlobalMode, effective_mode, NAME_COL
+from novades.__main__ import MainWindow
+from novades.main_window import DockSeparatorStyle
+from novades.widgets.editor import Editor
+from novades.cq_utils import export, get_occ_color
+from novades.display import DisplayMode, GlobalMode, effective_mode, NAME_COL
 
 code = """import cadquery as cq
 result = cq.Workplane("XY" )
@@ -2428,7 +2428,7 @@ def test_tree_has_five_columns_with_a_visible_header(main):
 
 
 def test_clicking_a_radio_sets_the_object_mode(main):
-    from cq_editor.widgets.object_tree import WIREFRAME_COL
+    from novades.widgets.object_tree import WIREFRAME_COL
 
     qtbot, win = main
 
@@ -2441,7 +2441,7 @@ def test_clicking_a_radio_sets_the_object_mode(main):
 
 
 def test_clicking_a_radio_snaps_the_global_mode_back_to_as_set(main_multi):
-    from cq_editor.widgets.object_tree import TRANSPARENT_COL
+    from novades.widgets.object_tree import TRANSPARENT_COL
 
     qtbot, win = main_multi
 
@@ -2462,7 +2462,7 @@ def test_clicking_a_radio_snaps_the_global_mode_back_to_as_set(main_multi):
 
 
 def test_global_row_radios_drive_the_global_mode(main):
-    from cq_editor.widgets.object_tree import HIDDEN_COL, SHADED_COL
+    from novades.widgets.object_tree import HIDDEN_COL, SHADED_COL
 
     qtbot, win = main
 
@@ -2476,7 +2476,7 @@ def test_global_row_radios_drive_the_global_mode(main):
 
 
 def test_setting_the_mode_programmatically_updates_the_radios(main):
-    from cq_editor.widgets.object_tree import WIREFRAME_COL, SHADED_COL
+    from novades.widgets.object_tree import WIREFRAME_COL, SHADED_COL
 
     qtbot, win = main
 
@@ -2576,7 +2576,7 @@ def test_stash_unstash_reinstalls_the_mode_radios(main):
 
 
 def test_radio_click_after_unstash_still_drives_display_mode(main):
-    from cq_editor.widgets.object_tree import TRANSPARENT_COL
+    from novades.widgets.object_tree import TRANSPARENT_COL
 
     qtbot, win = main
 
@@ -2597,7 +2597,7 @@ def test_radio_click_after_unstash_still_drives_display_mode(main):
 
 
 def test_global_row_label_names_the_current_mode(main):
-    from cq_editor.widgets.object_tree import NAME_COL
+    from novades.widgets.object_tree import NAME_COL
 
     qtbot, win = main
 
@@ -2614,7 +2614,7 @@ def test_global_row_label_names_the_current_mode(main):
 
 
 def test_toolbar_click_updates_the_all_row_radios(main):
-    from cq_editor.widgets.object_tree import (
+    from novades.widgets.object_tree import (
         HIDDEN_COL,
         WIREFRAME_COL,
         TRANSPARENT_COL,
@@ -2645,7 +2645,7 @@ def test_toolbar_click_updates_the_all_row_radios(main):
 
 
 def test_object_radio_click_resets_the_all_row_radios(main_multi):
-    from cq_editor.widgets.object_tree import HIDDEN_COL, WIREFRAME_COL
+    from novades.widgets.object_tree import HIDDEN_COL, WIREFRAME_COL
 
     qtbot, win = main_multi
 
@@ -2757,7 +2757,7 @@ def test_assembly_parts_hold_independent_modes(main):
 
 
 def test_assembly_mode_from_the_properties_editor_cascades(main):
-    from cq_editor.widgets.object_tree import HIDDEN_COL
+    from novades.widgets.object_tree import HIDDEN_COL
 
     qtbot, win = main
 
@@ -2776,7 +2776,7 @@ def test_assembly_mode_from_the_properties_editor_cascades(main):
 
 
 def test_clicking_an_assembly_root_radio_cascades_to_its_parts(main):
-    from cq_editor.widgets.object_tree import HIDDEN_COL
+    from novades.widgets.object_tree import HIDDEN_COL
 
     qtbot, win = main
 
@@ -2874,7 +2874,7 @@ def test_assembly_part_colors_survive_display_modes(main):
 
 
 def test_mode_and_axis_columns_keep_their_compact_width(main):
-    from cq_editor.widgets.object_tree import MODE_COLUMN_WIDTH
+    from novades.widgets.object_tree import MODE_COLUMN_WIDTH
 
     qtbot, win = main
 

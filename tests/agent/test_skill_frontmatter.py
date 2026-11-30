@@ -4,15 +4,15 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.skill_files import (
+from novades.agent.contracts import ToolContext
+from novades.agent.skill_files import (
     RESOURCE_CONTENT_LIMIT,
     SKILL_CONTENT_LIMIT,
     read_section,
     section_titles,
 )
-from cq_editor.agent.skills import SkillCatalog
-from cq_editor.agent.tools.skills import LoadSkillTool
+from novades.agent.skills import SkillCatalog
+from novades.agent.tools.skills import LoadSkillTool
 
 
 def _skill(root, name, text, resources=None):

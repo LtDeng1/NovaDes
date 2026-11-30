@@ -12,8 +12,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from cq_editor.agent.contracts import AgentConfig, ProviderConfig, ToolCall
-from cq_editor.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
+from novades.agent.contracts import AgentConfig, ProviderConfig, ToolCall
+from novades.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
 from evals.agent_eval import run_sample
 from evals.agent_suite import load_suite
 from evals.export_verify import verify_export

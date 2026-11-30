@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.sph.post_mpi import (
+from novades.agent.sph.post_mpi import (
     build_summary_mpi,
     read_mpi_energy,
     read_mpi_frames,

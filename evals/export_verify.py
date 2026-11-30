@@ -11,10 +11,10 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from cq_editor.agent.acceptance import evaluate_acceptance, parse_criteria
-from cq_editor.agent.documents import DocumentError, import_document_shape
-from cq_editor.agent.export_readback import compare_export_metrics
-from cq_editor.agent.geometry import describe_objects
+from novades.agent.acceptance import evaluate_acceptance, parse_criteria
+from novades.agent.documents import DocumentError, import_document_shape
+from novades.agent.export_readback import compare_export_metrics
+from novades.agent.geometry import describe_objects
 
 _SUFFIX = {"step": ".step", "stp": ".step", "brep": ".brep"}
 

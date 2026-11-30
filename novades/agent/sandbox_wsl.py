@@ -32,7 +32,7 @@ def build(*, command, workspace, run_temp, project_root, which):
         or prefix in (PurePosixPath("/opt"), PurePosixPath("/home"))
     ):
         raise OSError("WSL CAD Python 必须是发行版内 /usr、/opt 或 /home 下的 bin/python。")
-    if not (Path(project_root) / "cq_editor" / "agent" / "cad_worker.py").is_file():
+    if not (Path(project_root) / "novades" / "agent" / "cad_worker.py").is_file():
         raise OSError("WSL CAD 沙箱需要可访问的 NovaDes 源码目录。")
     try:
         root = win_to_wsl(project_root)
@@ -45,7 +45,7 @@ def build(*, command, workspace, run_temp, project_root, which):
     if (
         len(work_path.parts) <= 3
         or project_path.is_relative_to(work_path)
-        or work_path.is_relative_to(project_path / "cq_editor")
+        or work_path.is_relative_to(project_path / "novades")
     ):
         raise OSError("WSL CAD 沙箱需要独立的工作区，不能把安装目录或整个磁盘设为可写。")
     args = [
@@ -68,7 +68,7 @@ def build(*, command, workspace, run_temp, project_root, which):
         args += ["--ro-bind", str(prefix), str(prefix)]
     args += ["--ro-bind", root, root]
     args += ["--bind", work, work, "--bind", temp, temp, "--chdir", root, "--"]
-    args += [python, "-s", "-m", "cq_editor.agent.cad_worker", request, response]
+    args += [python, "-s", "-m", "novades.agent.cad_worker", request, response]
     return {
         "backend": "wsl-bwrap",
         "command": args,

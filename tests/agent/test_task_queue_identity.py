@@ -2,10 +2,10 @@
 """Runtime admission: queued tasks stay bound to their submission document."""
 from __future__ import annotations
 
-from cq_editor.agent.runtime import AgentRuntime
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.storage import SessionStore
-from cq_editor.agent.task_identity import TaskIdentity
+from novades.agent.runtime import AgentRuntime
+from novades.agent.session import AgentSession
+from novades.agent.storage import SessionStore
+from novades.agent.task_identity import TaskIdentity
 from task_identity_support import (
     ContextDispatcher,
     GateProvider,

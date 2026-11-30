@@ -14,11 +14,11 @@ import time
 from pathlib import Path
 from typing import Any
 
-from cq_editor.agent.acceptance import evaluate_acceptance, parse_criteria
-from cq_editor.agent.cad_process import run_script_process
-from cq_editor.agent.exact_geometry import closest_points
-from cq_editor.agent.exact_report import check_objects
-from cq_editor.agent.geometry import describe_objects
+from novades.agent.acceptance import evaluate_acceptance, parse_criteria
+from novades.agent.cad_process import run_script_process
+from novades.agent.exact_geometry import closest_points
+from novades.agent.exact_report import check_objects
+from novades.agent.geometry import describe_objects
 
 
 def load_manifest(path: str | Path) -> list[dict[str, Any]]:

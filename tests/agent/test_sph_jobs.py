@@ -5,8 +5,8 @@ from __future__ import annotations
 import json
 import time
 
-import cq_editor.agent.sph.jobs as jobs_mod
-from cq_editor.agent.sph.jobs import SphJobManager, get_manager
+import novades.agent.sph.jobs as jobs_mod
+from novades.agent.sph.jobs import SphJobManager, get_manager
 
 
 def _stub(monkeypatch, fn):

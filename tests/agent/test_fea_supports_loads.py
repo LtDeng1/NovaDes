@@ -5,9 +5,9 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
-from cq_editor.agent.fea.loads import GRAVITY_MM_S2, nodal_forces
-from cq_editor.agent.fea.study import Fixture, Load
-from cq_editor.agent.fea.supports import check_held, supports_of, unheld_motions
+from novades.agent.fea.loads import GRAVITY_MM_S2, nodal_forces
+from novades.agent.fea.study import Fixture, Load
+from novades.agent.fea.supports import check_held, supports_of, unheld_motions
 from fea_support import TinyFaces as _Faces
 from fea_support import face_ref as _ref
 from fea_support import tet_mesh as _mesh

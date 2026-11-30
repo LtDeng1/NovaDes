@@ -4,13 +4,13 @@ import json
 import subprocess
 from types import SimpleNamespace
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.fea import calculix, wsl_calculix
-from cq_editor.agent.sph.discovery import find_sph
-from cq_editor.agent.tools import sph, sph_jobs
-from cq_editor.agent.wsl import wsl_path
-from cq_editor.plugins import PluginStore
-from cq_editor.widgets.ai_cad_host_plugins import SolverPluginMixin
+from novades.agent.contracts import ToolContext
+from novades.agent.fea import calculix, wsl_calculix
+from novades.agent.sph.discovery import find_sph
+from novades.agent.tools import sph, sph_jobs
+from novades.agent.wsl import wsl_path
+from novades.plugins import PluginStore
+from novades.widgets.ai_cad_host_plugins import SolverPluginMixin
 
 
 def _source(tmp_path, manifest):

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.sph import discovery
+from novades.agent.sph import discovery
 
 
 @pytest.fixture(autouse=True)
@@ -115,7 +115,7 @@ def test_resolve_distro_passes_the_plugin_config_the_host_builds(tmp_path):
     so the field has to survive that conversion."""
     import json
 
-    from cq_editor.plugins import PluginStore
+    from novades.plugins import PluginStore
 
     market = tmp_path / "market"
     (market / "src2").mkdir(parents=True)

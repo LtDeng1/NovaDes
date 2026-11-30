@@ -7,14 +7,14 @@ from types import SimpleNamespace
 
 from build123d import Box
 
-from cq_editor.agent.model_version import (
+from novades.agent.model_version import (
     export_version_error,
     version_info,
     version_note,
 )
-from cq_editor.agent.revisions import code_revision
-from cq_editor.widgets import ai_cad_host as host_module
-from cq_editor.widgets.ai_agent_execution import CadToolService
+from novades.agent.revisions import code_revision
+from novades.widgets import ai_cad_host as host_module
+from novades.widgets.ai_agent_execution import CadToolService
 
 
 class _Signal:
@@ -209,7 +209,7 @@ def test_service_inspection_carries_the_bound_version(tmp_path):
     assert report["model_version"]["model_current"] is True
 
 def test_face_annotations_can_require_the_referenced_model_revision():
-    from cq_editor.agent.model_version import reference_version_error
+    from novades.agent.model_version import reference_version_error
 
     version = version_info("new", "new")
     assert reference_version_error(version, "new") is None

@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.tools.registry import build_default_registry
-from cq_editor.agent.tools.scaffold import ScaffoldProjectTool
+from novades.agent.contracts import ToolContext
+from novades.agent.tools.registry import build_default_registry
+from novades.agent.tools.scaffold import ScaffoldProjectTool
 
 
 def _run(root, **arguments):

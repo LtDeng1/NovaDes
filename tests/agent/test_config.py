@@ -4,8 +4,8 @@ from __future__ import annotations
 import json
 import os
 
-from cq_editor.agent.config import AgentConfigStore, preset_by_key
-from cq_editor.agent.contracts import AgentConfig, ApprovalMode, ProviderConfig
+from novades.agent.config import AgentConfigStore, preset_by_key
+from novades.agent.contracts import AgentConfig, ApprovalMode, ProviderConfig
 
 _ENV_KEYS = (
     "NOVADES_AGENT_HOME",

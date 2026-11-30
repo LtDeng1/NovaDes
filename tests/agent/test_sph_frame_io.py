@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.frame_io import (
+from novades.agent.sph.common import SphError
+from novades.agent.sph.frame_io import (
     read_frame_file,
     read_frame_index,
     resolve_output_dir,

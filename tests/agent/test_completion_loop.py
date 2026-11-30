@@ -4,16 +4,16 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     ToolCall,
     ToolResult,
     ToolSpec,
 )
-from cq_editor.agent.events import EventType
-from cq_editor.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
-from cq_editor.agent.revisions import code_revision
-from cq_editor.agent.tools.base import FunctionTool, ToolRegistry
-from cq_editor.agent.tools.registry import build_default_registry
+from novades.agent.events import EventType
+from novades.agent.provider import ProviderDelta, ProviderDone, ProviderToolCalls
+from novades.agent.revisions import code_revision
+from novades.agent.tools.base import FunctionTool, ToolRegistry
+from novades.agent.tools.registry import build_default_registry
 from loop_support import CODE, make_loop
 
 

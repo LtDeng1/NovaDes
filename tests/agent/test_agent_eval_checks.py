@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from cq_editor.agent.contracts import AgentConfig, ProviderConfig
+from novades.agent.contracts import AgentConfig, ProviderConfig
 from evals import run_agent_eval as cli
 from evals.agent_metrics import metrics, summarize
 from evals.agent_suite import case_from_replay, load_suite

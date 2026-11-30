@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.skills import SkillCatalog
-from cq_editor.agent.tools.skills import LoadSkillTool
+from novades.agent.contracts import ToolContext
+from novades.agent.skills import SkillCatalog
+from novades.agent.tools.skills import LoadSkillTool
 
 
 def _flat(root, relative, name, text):

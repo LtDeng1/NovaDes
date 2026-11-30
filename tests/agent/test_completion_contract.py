@@ -4,13 +4,13 @@ from __future__ import annotations
 
 import json
 
-from cq_editor.agent.completion import (
+from novades.agent.completion import (
     CompletionTracker,
     completed_line,
     completion_nudge,
     evaluate_completion,
 )
-from cq_editor.agent.contracts import ToolResult
+from novades.agent.contracts import ToolResult
 
 REV = "rev-1"
 CONTEXT = {"revision": REV, "last_success_revision": REV}

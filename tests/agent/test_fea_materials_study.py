@@ -6,13 +6,13 @@ import json
 
 import pytest
 
-from cq_editor.agent.fea.materials import (
+from novades.agent.fea.materials import (
     library_path,
     load_library,
     material_from_spec,
 )
-from cq_editor.agent.fea.study import parse_study
-from cq_editor.agent.fea.study_io import study_value
+from novades.agent.fea.study import parse_study
+from novades.agent.fea.study_io import study_value
 
 
 def test_material_library_ships_common_engineering_materials():

@@ -14,9 +14,9 @@ import time
 from pathlib import Path
 from typing import Any
 
-from cq_editor.agent.cad_process import run_script_process
-from cq_editor.agent.model_version import version_info
-from cq_editor.agent.revisions import code_revision, revision_matches
+from novades.agent.cad_process import run_script_process
+from novades.agent.model_version import version_info
+from novades.agent.revisions import code_revision, revision_matches
 
 from .agent_host_geometry import HostGeometryMixin
 from .agent_host_io import HostIoMixin

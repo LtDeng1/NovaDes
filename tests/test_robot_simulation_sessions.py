@@ -10,10 +10,10 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication, QMainWindow, QStackedWidget  # noqa: E402
 
-from cq_editor.automations import AutomationStore  # noqa: E402
-from cq_editor.pages.host import PAGE_PLUGINS, PageHost  # noqa: E402
-from cq_editor.plugins import PluginStore  # noqa: E402
-from cq_editor.widgets.object_tree import ObjectTree  # noqa: E402
+from novades.automations import AutomationStore  # noqa: E402
+from novades.pages.host import PAGE_PLUGINS, PageHost  # noqa: E402
+from novades.plugins import PluginStore  # noqa: E402
+from novades.widgets.object_tree import ObjectTree  # noqa: E402
 
 
 class _Context:

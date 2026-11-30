@@ -6,11 +6,11 @@ from types import SimpleNamespace
 
 import pytest
 
-from cq_editor import main_window_model_status as wiring
-from cq_editor.agent.model_status import build_model_status, status_tooltip
-from cq_editor.agent.model_version import version_info
-from cq_editor.agent.revisions import code_revision
-from cq_editor.widgets.ai_cad_host_versions import ModelVersionMixin
+from novades import main_window_model_status as wiring
+from novades.agent.model_status import build_model_status, status_tooltip
+from novades.agent.model_version import version_info
+from novades.agent.revisions import code_revision
+from novades.widgets.ai_cad_host_versions import ModelVersionMixin
 
 CODE_A = "from build123d import *\npart = Box(10, 10, 5)\nshow_object(part)\n"
 CODE_B = "from build123d import *\npart = Box(12, 10, 5)\nshow_object(part)\n"

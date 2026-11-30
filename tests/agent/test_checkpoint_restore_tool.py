@@ -5,8 +5,8 @@ from __future__ import annotations
 import json
 import threading
 
-from cq_editor.agent.contracts import ToolContext
-from cq_editor.agent.tools.checkpoints import RestoreCheckpointTool
+from novades.agent.contracts import ToolContext
+from novades.agent.tools.checkpoints import RestoreCheckpointTool
 
 
 class _Host:

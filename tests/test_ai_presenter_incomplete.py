@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
-from cq_editor.agent.events import EventType
-from cq_editor.widgets.ai_presenter_events import PresenterEventMixin
+from novades.agent.events import EventType
+from novades.widgets.ai_presenter_events import PresenterEventMixin
 
 
 class _Chat:

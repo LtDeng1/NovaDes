@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from cq_editor.agent.revisions import code_revision
+from novades.agent.revisions import code_revision
 from fault_support import CheckpointEvalHost
 
 START = (

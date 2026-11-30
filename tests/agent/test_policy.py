@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 from __future__ import annotations
 
-from cq_editor.agent.contracts import (
+from novades.agent.contracts import (
     ApprovalMode,
     ToolRisk,
     ToolSpec,
 )
-from cq_editor.agent.policy import ApprovalDecision, ApprovalPolicy
+from novades.agent.policy import ApprovalDecision, ApprovalPolicy
 
 
 def spec(risk):
@@ -46,8 +46,8 @@ def test_policies_do_not_share_state():
 
 
 def test_auto_mode_still_asks_before_cad_python_and_external_solvers():
-    from cq_editor.agent.tools.cad import RunCurrentScriptTool, WriteAndRunTool
-    from cq_editor.agent.tools.fea import RunFeaTool
+    from novades.agent.tools.cad import RunCurrentScriptTool, WriteAndRunTool
+    from novades.agent.tools.fea import RunFeaTool
 
     policy = ApprovalPolicy(ApprovalMode.AUTO)
     for tool in (RunCurrentScriptTool, WriteAndRunTool, RunFeaTool):

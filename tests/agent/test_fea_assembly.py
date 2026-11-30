@@ -6,13 +6,13 @@ import numpy as np
 import pytest
 from build123d import Box, Pos
 
-from cq_editor.agent.fea.assembly_mesh import check_connected, combine, tie_blocks
-from cq_editor.agent.fea.c3d10 import c3d10_elements
-from cq_editor.agent.fea.deck import write_deck
-from cq_editor.agent.fea.faces import FaceTable
-from cq_editor.agent.fea.netgen_mesh import netgen_available
-from cq_editor.agent.fea.part_mesh import mesh_study
-from cq_editor.agent.fea.study import parse_study
+from novades.agent.fea.assembly_mesh import check_connected, combine, tie_blocks
+from novades.agent.fea.c3d10 import c3d10_elements
+from novades.agent.fea.deck import write_deck
+from novades.agent.fea.faces import FaceTable
+from novades.agent.fea.netgen_mesh import netgen_available
+from novades.agent.fea.part_mesh import mesh_study
+from novades.agent.fea.study import parse_study
 
 pytestmark = pytest.mark.skipif(
     not netgen_available(), reason="netgen is not installed"
@@ -147,9 +147,9 @@ def test_connections_must_name_faces_of_the_right_and_distinct_parts(assembly):
 def test_assembly_deck_uses_c3d10_and_ties_before_the_step(assembly, tmp_path):
     faces, study, volume, materials = assembly
     surfaces, ties = tie_blocks(volume, study.connections, faces, 0.1)
-    from cq_editor.agent.fea.loads import nodal_forces
-    from cq_editor.agent.fea.part_mesh import density_of_element
-    from cq_editor.agent.fea.supports import supports_of
+    from novades.agent.fea.loads import nodal_forces
+    from novades.agent.fea.part_mesh import density_of_element
+    from novades.agent.fea.supports import supports_of
 
     supports = supports_of(volume, study.fixtures, faces)
     forces = nodal_forces(

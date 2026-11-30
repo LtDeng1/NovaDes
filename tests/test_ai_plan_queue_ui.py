@@ -11,9 +11,9 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication, QLabel  # noqa: E402
 
-from cq_editor.agent.plan import PlanStep  # noqa: E402
-from cq_editor.widgets.ai_plan_panel import PlanPanel  # noqa: E402
-from cq_editor.widgets.ai_queue_panel import QueuePanel  # noqa: E402
+from novades.agent.plan import PlanStep  # noqa: E402
+from novades.widgets.ai_plan_panel import PlanPanel  # noqa: E402
+from novades.widgets.ai_queue_panel import QueuePanel  # noqa: E402
 
 _APP = None
 

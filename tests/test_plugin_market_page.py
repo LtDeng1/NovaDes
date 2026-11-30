@@ -12,13 +12,13 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.pages.plugin_cards import PluginDetail  # noqa: E402
-from cq_editor.plugins import (  # noqa: E402
+from novades.pages.plugin_cards import PluginDetail  # noqa: E402
+from novades.plugins import (  # noqa: E402
     FEA_SOLVER_API_VERSION,
     KIND_FEA_SOLVER,
     PluginStore,
 )
-from cq_editor.plugins.workspace_app import workspace_app_package  # noqa: E402
+from novades.plugins.workspace_app import workspace_app_package  # noqa: E402
 
 _APP = None
 
@@ -40,7 +40,7 @@ def test_builtins_are_installed_and_locked(tmp_path):
 
 
 def test_robot_simulation_is_optional_and_only_enabled_plugins_can_open(tmp_path):
-    from cq_editor.pages import PluginMarketPage
+    from novades.pages import PluginMarketPage
 
     store = PluginStore(tmp_path / "plugins.json")
     record = store.get("bundled.robot-simulation")
@@ -191,7 +191,7 @@ def test_fea_solver_plugin_is_declarative_and_enable_gated(tmp_path):
 
 
 def test_page_groups_filters_and_detail(_qapp, tmp_path):
-    from cq_editor.pages import PluginMarketPage
+    from novades.pages import PluginMarketPage
 
     store = PluginStore(tmp_path / "plugins.json")
     page = PluginMarketPage(store)

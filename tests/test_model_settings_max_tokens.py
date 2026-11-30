@@ -7,15 +7,15 @@ import pytest
 
 pytest.importorskip("PySide6")
 
-from cq_editor.agent.contracts import (  # noqa: E402
+from novades.agent.contracts import (  # noqa: E402
     DEFAULT_CONTEXT_WINDOW,
     DEFAULT_MAX_TOKENS,
 )
-from cq_editor.agent.model_options import (  # noqa: E402
+from novades.agent.model_options import (  # noqa: E402
     INPUT_TEXT,
     ModelOptions,
 )
-from cq_editor.widgets.model_settings.model_dialog import (  # noqa: E402
+from novades.widgets.model_settings.model_dialog import (  # noqa: E402
     AddModelDialog,
 )
 

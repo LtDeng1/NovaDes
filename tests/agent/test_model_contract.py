@@ -4,22 +4,22 @@ from __future__ import annotations
 
 import pytest
 
-from cq_editor.agent.config import AgentConfigStore
-from cq_editor.agent.contracts import AgentConfig, ProviderConfig
-from cq_editor.agent.model_contract import (
+from novades.agent.config import AgentConfigStore
+from novades.agent.contracts import AgentConfig, ProviderConfig
+from novades.agent.model_contract import (
     blocking_issues,
     capabilities_for,
     issues_to_dict,
     validate_model,
     validate_provider,
 )
-from cq_editor.agent.model_options import ModelOptions, PROTOCOL_OPENAI
-from cq_editor.agent.profiles import ProviderProfile, apply_active
-from cq_editor.agent.provider import ProviderError
-from cq_editor.agent.providers.openai_compat import OpenAICompatibleProvider
-from cq_editor.agent.runtime import AgentRuntime
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.storage import SessionStore
+from novades.agent.model_options import ModelOptions, PROTOCOL_OPENAI
+from novades.agent.profiles import ProviderProfile, apply_active
+from novades.agent.provider import ProviderError
+from novades.agent.providers.openai_compat import OpenAICompatibleProvider
+from novades.agent.runtime import AgentRuntime
+from novades.agent.session import AgentSession
+from novades.agent.storage import SessionStore
 
 _ENV_KEYS = (
     "NOVADES_AGENT_BASE_URL",

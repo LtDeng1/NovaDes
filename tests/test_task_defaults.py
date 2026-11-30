@@ -14,12 +14,12 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.main_window_actions import render_code  # noqa: E402
-from cq_editor.tasks import (  # noqa: E402
+from novades.main_window_actions import render_code  # noqa: E402
+from novades.tasks import (  # noqa: E402
     default_task_code,
     is_legacy_starter_code,
 )
-from cq_editor.widgets.task_sidebar_actions import activate_code  # noqa: E402
+from novades.widgets.task_sidebar_actions import activate_code  # noqa: E402
 
 from task_flow_fakes import make_sidebar  # noqa: E402
 

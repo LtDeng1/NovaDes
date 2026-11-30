@@ -9,9 +9,9 @@ from __future__ import annotations
 
 from typing import Any
 
-from cq_editor.agent.acceptance import evaluate_acceptance, parse_criteria
-from cq_editor.agent.exact_report import check_objects
-from cq_editor.agent.geometry import describe_objects
+from novades.agent.acceptance import evaluate_acceptance, parse_criteria
+from novades.agent.exact_report import check_objects
+from novades.agent.geometry import describe_objects
 
 from .runner import measure_clearances
 

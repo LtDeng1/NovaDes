@@ -94,7 +94,7 @@ def _run_child(job: dict, timeout: float) -> dict:
         env = dict(os.environ)
         # The worker imports only the standard library, numpy and netgen;
         # running its file directly keeps a frozen NovaDes independent of a
-        # separate cq_editor installation in the chosen Python.
+        # separate novades installation in the chosen Python.
         env.pop("PYTHONPATH", None)
         env["PYTHONIOENCODING"] = "utf-8"
         flags = getattr(subprocess, "CREATE_NO_WINDOW", 0) if os.name == "nt" else 0

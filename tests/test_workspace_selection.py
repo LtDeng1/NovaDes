@@ -15,13 +15,13 @@ pytest.importorskip("PySide6")
 
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from cq_editor.projects import (  # noqa: E402
+from novades.projects import (  # noqa: E402
     KIND_WORKSPACE,
     ProjectStore,
     default_workspace_path,
 )
-from cq_editor.widgets.ai_cad_host import NovadesCadHost  # noqa: E402
-from cq_editor.widgets.task_sidebar_footer import FAKE_ACCOUNT_NAME  # noqa: E402
+from novades.widgets.ai_cad_host import NovadesCadHost  # noqa: E402
+from novades.widgets.task_sidebar_footer import FAKE_ACCOUNT_NAME  # noqa: E402
 
 from task_flow_fakes import make_sidebar  # noqa: E402
 

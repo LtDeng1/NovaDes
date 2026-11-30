@@ -3,7 +3,7 @@
 
 import json
 
-from cq_editor.plugins import PluginStore
+from novades.plugins import PluginStore
 
 
 def _market(root, name, plugin_id):

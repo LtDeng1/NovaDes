@@ -5,9 +5,9 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
-from cq_editor.agent.sph.deck_solid import generate_solid_deck
-from cq_editor.agent.sph.geometry_study import parse_geometry_study
-from cq_editor.agent.sph.solid_materials import resolve_solid_material
+from novades.agent.sph.deck_solid import generate_solid_deck
+from novades.agent.sph.geometry_study import parse_geometry_study
+from novades.agent.sph.solid_materials import resolve_solid_material
 
 
 def _points():

@@ -3,8 +3,8 @@ timid = True
 branch = True
 source = src
 omit =
-    cq_editor/__main__.py
-    cq_editor/widgets/pyhighlight.py
+    novades/__main__.py
+    novades/widgets/pyhighlight.py
 
 [report]
 exclude_lines =

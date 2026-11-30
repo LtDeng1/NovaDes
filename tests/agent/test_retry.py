@@ -4,16 +4,16 @@ from __future__ import annotations
 
 import threading
 
-from cq_editor.agent.contracts import ToolCall
-from cq_editor.agent.events import EventType
-from cq_editor.agent.provider import (
+from novades.agent.contracts import ToolCall
+from novades.agent.events import EventType
+from novades.agent.provider import (
     ProviderDelta,
     ProviderDone,
     ProviderError,
     ProviderToolCallDelta,
     ProviderToolCalls,
 )
-from cq_editor.agent.retry import (
+from novades.agent.retry import (
     AUTH,
     CONTEXT_OVERFLOW,
     NETWORK,
@@ -24,7 +24,7 @@ from cq_editor.agent.retry import (
     retry_decision,
     wait_with_cancel,
 )
-from cq_editor.agent.session import AgentSession
+from novades.agent.session import AgentSession
 from retry_support import _Provider, _calls, _make_loop
 
 

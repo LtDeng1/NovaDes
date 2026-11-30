@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Compatibility shim for the old pyqtgraph preferences dialog.
 
-The UI now lives in :mod:`cq_editor.settings` and follows ZCode's left-nav
+The UI now lives in :mod:`novades.settings` and follows ZCode's left-nav
 settings page; the old import path and class names keep working.
 """
 

@@ -13,15 +13,15 @@ import time
 from pathlib import Path
 from typing import Any
 
-from cq_editor.agent.artifacts import ArtifactStore
-from cq_editor.agent.contracts import ApprovalMode, ToolContext, ToolResult
-from cq_editor.agent.events import EventLog, EventSink, EventType
-from cq_editor.agent.loop import AgentLoop
-from cq_editor.agent.policy import ApprovalPolicy
-from cq_editor.agent.revisions import revision_from_result
-from cq_editor.agent.session import AgentSession
-from cq_editor.agent.tools.registry import build_default_registry
-from cq_editor.agent.trace import RunTrace
+from novades.agent.artifacts import ArtifactStore
+from novades.agent.contracts import ApprovalMode, ToolContext, ToolResult
+from novades.agent.events import EventLog, EventSink, EventType
+from novades.agent.loop import AgentLoop
+from novades.agent.policy import ApprovalPolicy
+from novades.agent.revisions import revision_from_result
+from novades.agent.session import AgentSession
+from novades.agent.tools.registry import build_default_registry
+from novades.agent.trace import RunTrace
 
 from .agent_host import EvalCadHost
 

@@ -5,8 +5,8 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from cq_editor.agent.geometry import cancel_requested
-from cq_editor.agent.model_version import export_version_error
+from novades.agent.geometry import cancel_requested
+from novades.agent.model_version import export_version_error
 
 from .agent_snapshot import render_snapshot
 
@@ -72,7 +72,7 @@ class HostIoMixin:
         fmt = str(prepared.get("fmt") or "")
         shapes = list(prepared.get("shapes") or [])
         try:
-            from cq_editor.cq_export import export
+            from novades.cq_export import export
 
             target.parent.mkdir(parents=True, exist_ok=True)
             export(shapes, fmt, str(target))

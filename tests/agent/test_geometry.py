@@ -8,12 +8,12 @@ from types import SimpleNamespace
 import pytest
 from build123d import Box, Cylinder
 
-from cq_editor.agent.contracts import ToolCall, ToolContext
-from cq_editor.agent.geometry import describe_objects, shape_metrics
-from cq_editor.agent.tools.base import ToolRegistry
-from cq_editor.agent.tools.cad import InspectGeometryTool
-from cq_editor.agent.tools.registry import build_default_registry
-from cq_editor.widgets.ai_cad_host import NovadesCadHost
+from novades.agent.contracts import ToolCall, ToolContext
+from novades.agent.geometry import describe_objects, shape_metrics
+from novades.agent.tools.base import ToolRegistry
+from novades.agent.tools.cad import InspectGeometryTool
+from novades.agent.tools.registry import build_default_registry
+from novades.widgets.ai_cad_host import NovadesCadHost
 
 
 class _Node:

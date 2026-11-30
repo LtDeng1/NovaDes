@@ -5,9 +5,9 @@ from types import SimpleNamespace
 
 from PySide6.QtWidgets import QPushButton, QWidget
 
-from cq_editor.projects import ProjectStore
-from cq_editor.tasks import TaskStore
-from cq_editor.widgets.task_sidebar import TaskSidebar
+from novades.projects import ProjectStore
+from novades.tasks import TaskStore
+from novades.widgets.task_sidebar import TaskSidebar
 
 
 class _Session:

@@ -5,8 +5,8 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.vtk_xml_reader import (
+from novades.agent.sph.common import SphError
+from novades.agent.sph.vtk_xml_reader import (
     read_mpi_frame,
     read_pvtu_frame,
     read_vtu_piece,

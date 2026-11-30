@@ -6,8 +6,8 @@ import numpy as np
 import pytest
 from build123d import Box, Cylinder
 
-from cq_editor.agent.sph.common import SphError
-from cq_editor.agent.sph.particles import fill_shape, particle_mass
+from novades.agent.sph.common import SphError
+from novades.agent.sph.particles import fill_shape, particle_mass
 
 
 def test_box_fill_counts_and_units():
